@@ -3,6 +3,15 @@ message: "If you use this package, please cite the paper and the package."
 title: "Replication package for: Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings"
 type: dataset
 version: 1.0.0
+doi: 10.5281/zenodo.25503893
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25503893
+    description: Version 1.0.0
+  - type: doi
+    value: 10.5281/zenodo.25503892
+    description: All versions (resolves to the latest)
+repository-code: "https://github.com/hamzasdq11/algorithmic-attention-replication"
 date-released: 2026-12-22
 license: CC-BY-4.0
 authors:

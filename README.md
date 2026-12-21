@@ -1,5 +1,7 @@
 # Replication package: Algorithmic attention under model uncertainty
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25503893.svg)](https://doi.org/10.5281/zenodo.25503893)
+
 Data, code and results for
 
 > Siddiqui, M. H. (2026). *Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings.* Manuscript.
@@ -82,7 +84,11 @@ Tested with Python 3.13, numpy 2.5, pandas 3.0, scipy 1.18 and matplotlib 3.11. 
 
 ## Citation
 
-Please cite the paper and this package. Citation details are in [`CITATION.cff`](CITATION.cff); the DOI is on the Zenodo record.
+Please cite the paper and this package:
+
+> Siddiqui, M. H. (2026). *Replication package for: Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25503893
+
+The DOI above identifies version 1.0.0, the files analysed in the paper. https://doi.org/10.5281/zenodo.25503892 always resolves to the latest version. Citation details are also in [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 
