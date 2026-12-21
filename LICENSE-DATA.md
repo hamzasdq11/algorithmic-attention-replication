@@ -1,7 +1,7 @@
 # Data licence
 
 The data, results, figures and documentation in this repository (everything outside
-`code/`, `replicate.py` and `scripts/`) are licensed under the Creative Commons
+`code/`, `posthoc/*.py`, `figures/*.py`, `replicate.py` and `scripts/`) are licensed under the Creative Commons
 Attribution 4.0 International licence (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 

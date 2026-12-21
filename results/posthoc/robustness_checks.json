@@ -1,0 +1,124 @@
+{
+ "screening": {
+  "O1": {
+   "within_mean": 0.047387096774193595,
+   "within_max_model": 0.10539999999999992,
+   "between": 0.3298729032258064,
+   "excess": 0.2824858064516128,
+   "excess_ci": [
+    0.24473225806451612,
+    0.32621397849462364
+   ],
+   "ratio": 6.96123893805309
+  },
+  "O2": {
+   "turnover": 0.33083870967741935,
+   "beyond_25pct": 0.24916129032258066,
+   "beyond_30pct": 0.18023655913978498,
+   "bottom_half": 0.06666666666666667,
+   "pool_top10_and_bottomhalf": 0.184,
+   "of_ever_selected_bottomhalf": 0.6788321167883211
+  },
+  "O3": {
+   "2": {
+    "flagged_share": 0.13363199999999967,
+    "recall": 0.24102482448554652,
+    "precision": 0.9520965374511243,
+    "base_rate": 0.5242160000000012,
+    "coverage_ever_selected": 0.4807497516831636
+   },
+   "3": {
+    "flagged_share": 0.1971680000000001,
+    "recall": 0.3574710220699233,
+    "precision": 0.9471743316744357,
+    "base_rate": 0.5202720000000005,
+    "coverage_ever_selected": 0.5479620420627376
+   },
+   "5": {
+    "flagged_share": 0.2744240000000001,
+    "recall": 0.4987556595321074,
+    "precision": 0.9334750345127556,
+    "base_rate": 0.5124000000000005,
+    "coverage_ever_selected": 0.6350050847619246
+   },
+   "7": {
+    "flagged_share": 0.32610400000000045,
+    "recall": 0.5910640890680504,
+    "precision": 0.90968303868216,
+    "base_rate": 0.5010240000000001,
+    "coverage_ever_selected": 0.698404744296893
+   }
+  },
+  "O4": {
+   "rho_median": 0.5844125348077743,
+   "rho_min": 0.22638318559654536,
+   "rho_max": 0.777718960825428,
+   "turnover_raw": 0.33083870967741935,
+   "turnover_len_adj": 0.3738064516129032,
+   "len_overlap_queue": 0.5012903225806452,
+   "median_len_rank_contested": 156.0,
+   "median_len_rank_excluded": 92.0
+  }
+ },
+ "held_out": {
+  "O1": {
+   "within_mean": 0.04425833333333337,
+   "within_max_model": 0.07220000000000006,
+   "between": 0.3364446969696969,
+   "excess": 0.2921863636363635,
+   "excess_ci": [
+    0.2400643939393939,
+    0.3355340909090908
+   ],
+   "ratio": 7.601838380034569
+  },
+  "O2": {
+   "turnover": 0.3381818181818182,
+   "beyond_25pct": 0.2562121212121212,
+   "beyond_30pct": 0.1896969696969697,
+   "bottom_half": 0.0590909090909091,
+   "pool_top10_and_bottomhalf": 0.116,
+   "of_ever_selected_bottomhalf": 0.4608695652173913
+  },
+  "O3": {
+   "2": {
+    "flagged_share": 0.13363199999999972,
+    "recall": 0.28778331378505373,
+    "precision": 0.8161507277404858,
+    "base_rate": 0.3776320000000009,
+    "coverage_ever_selected": 0.558382231775331
+   },
+   "3": {
+    "flagged_share": 0.20491999999999988,
+    "recall": 0.45228951691982827,
+    "precision": 0.7984727138902586,
+    "base_rate": 0.3612640000000002,
+    "coverage_ever_selected": 0.6443752945756417
+   },
+   "5": {
+    "flagged_share": 0.2783600000000002,
+    "recall": 0.6190869625721368,
+    "precision": 0.7278954554373553,
+    "base_rate": 0.3270640000000006,
+    "coverage_ever_selected": 0.7454077223583007
+   },
+   "7": {
+    "flagged_share": 0.3248160000000007,
+    "recall": 0.7222221774153611,
+    "precision": 0.6242748489397003,
+    "base_rate": 0.28084800000000015,
+    "coverage_ever_selected": 0.8188455903319404
+   }
+  },
+  "O4": {
+   "rho_median": 0.5720272099231266,
+   "rho_min": 0.44176399468004907,
+   "rho_max": 0.6950119685185054,
+   "turnover_raw": 0.3381818181818182,
+   "turnover_len_adj": 0.38848484848484843,
+   "len_overlap_queue": 0.44666666666666666,
+   "median_len_rank_contested": 164.0,
+   "median_len_rank_excluded": 87.0
+  }
+ }
+}

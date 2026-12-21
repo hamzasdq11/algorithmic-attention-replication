@@ -3,9 +3,13 @@
     python replicate.py            # full run, about 10 minutes on a laptop
     python replicate.py --check    # also compare the new results with results/
 
+Two tiers are run and reported separately:
+  1. the analysis released in v1.0.0 (frozen code, post-freeze addendum, revision checks) and
+  2. the post hoc analyses in posthoc/, added in v1.1.0 after the main results were known.
+
 Outputs are written to reproduced/ (out_screening, out_held_out, out_screening12,
-out_revision, figures). The analysis scripts in code/ are run unchanged: their
-SHA-256 hashes are checked against code/FROZEN_HASHES.txt first. The scripts were
+out_revision, figures, out_posthoc). The scripts in code/ are unchanged since v1.0.0; the
+hashes of the three frozen files are checked against code/FROZEN_HASHES.txt first. The scripts were
 written for the author's workspace, so this wrapper redirects their two data paths
 (load.load and the free-answer file pattern in revision.py) to data/ before running
 them. Nothing else is altered.
@@ -50,6 +54,16 @@ runpy.run_path(script, run_name="__main__")
 '''
 
 
+TIER1 = [("out_screening/results.json", "results/screening/results.json"),
+         ("out_held_out/results.json", "results/held_out/results.json"),
+         ("out_screening12/results.json", "results/screening12/results.json"),
+         ("out_screening/addendum.json", "results/screening/addendum.json"),
+         ("out_held_out/addendum.json", "results/held_out/addendum.json"),
+         ("out_revision/revision.json", "results/revision/revision.json")]
+TIER2 = [(f"out_posthoc/{f}.json", f"results/posthoc/{f}.json")
+         for f in ("supplementary_values", "robustness_checks", "relief")]
+
+
 def check_hashes():
     lines = open(os.path.join(CODE, "FROZEN_HASHES.txt")).read().split("\n")
     ok = True
@@ -69,14 +83,13 @@ def run(script, *args):
     subprocess.run([sys.executable, "-c", SHIM, ROOT, CODE, script, *args], cwd=OUT, check=True)
 
 
-def compare():
+def run_posthoc(script):
+    print(f"\n>>> posthoc/{script}", flush=True)
+    subprocess.run([sys.executable, os.path.join(ROOT, "posthoc", script), os.path.join(OUT, "out_posthoc")], check=True)
+
+
+def compare(pairs):
     """Compare reproduced JSON results with the published ones in results/."""
-    pairs = [("out_screening/results.json", "results/screening/results.json"),
-             ("out_held_out/results.json", "results/held_out/results.json"),
-             ("out_screening12/results.json", "results/screening12/results.json"),
-             ("out_screening/addendum.json", "results/screening/addendum.json"),
-             ("out_held_out/addendum.json", "results/held_out/addendum.json"),
-             ("out_revision/revision.json", "results/revision/revision.json")]
 
     def flat(o, p=""):
         if isinstance(o, dict):
@@ -96,7 +109,7 @@ def compare():
         bad = [k for k in bad if "seconds" not in k and "time" not in k.lower()]
         all_ok &= not bad
         print(f"  {old}: {len(b) - len(bad)} of {len(b)} values identical" + (f"; differ: {bad[:5]}" if bad else ""))
-    print("\nAll published results reproduced." if all_ok else "\nSome values differ (see above).")
+    return all_ok
 
 
 def _same(x, y):
@@ -115,6 +128,14 @@ if __name__ == "__main__":
         run("addendum.py", sample, f"out_{sample}")
     run("revision.py")
     run("figures.py")
+    print("\n=== Post hoc analyses (added in v1.1.0, not part of the frozen analysis) ===")
+    for script in ["supplementary_values.py", "robustness_checks.py", "relief.py"]:
+        run_posthoc(script)
     if "--check" in sys.argv:
-        print("\nComparing with results/:")
-        compare()
+        print("\nTier 1, analysis released in v1.0.0, compared with results/:")
+        ok = compare(TIER1)
+        print("\nTier 2, post hoc analyses added in v1.1.0, compared with results/posthoc/:")
+        ok &= compare(TIER2)
+        ok &= subprocess.run([sys.executable, os.path.join(ROOT, "posthoc", "check_paper_values.py"), os.path.join(OUT, "out_posthoc")]).returncode == 0
+        print("\nAll published results reproduced." if ok else "\nSome values differ (see above).")
+        sys.exit(0 if ok else 1)

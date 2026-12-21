@@ -1,0 +1,72 @@
+{
+ "variance_shares_percent": {
+  "screening": {
+   "complaint": 56.376186345507605,
+   "model": 12.701907414006527,
+   "complaint_x_model": 21.55754725578129,
+   "prompt": 0.35691923856683927,
+   "complaint_x_prompt": 0.7283721243302208,
+   "model_x_prompt": 1.9754331594687538,
+   "residual": 6.303634462338772
+  },
+  "held_out": {
+   "complaint": 60.75914543830031,
+   "model": 10.398447537207169,
+   "complaint_x_model": 19.445022879541998,
+   "prompt": 0.3352019741905743,
+   "complaint_x_prompt": 0.7421650236070569,
+   "model_x_prompt": 2.257494945942973,
+   "residual": 6.0625222012099345
+  }
+ },
+ "table4_percent": {
+  "0.70": {
+   "turnover_5": 59.2523976555436,
+   "turnover_10": 51.777942503788665,
+   "turnover_20": 42.302580947184445,
+   "turnover_50": 24.563531327518607,
+   "max_not_excluded_20": 100.0
+  },
+  "0.80": {
+   "turnover_5": 48.862257669216056,
+   "turnover_10": 42.29490337366428,
+   "turnover_20": 34.256864116755345,
+   "turnover_50": 19.75739866861662,
+   "max_not_excluded_20": 100.0
+  },
+  "0.90": {
+   "turnover_5": 34.82934564131992,
+   "turnover_10": 29.880870417945427,
+   "turnover_20": 24.009583322917383,
+   "turnover_50": 13.7623250517392,
+   "max_not_excluded_20": 100.0
+  },
+  "0.95": {
+   "turnover_5": 24.71016873839318,
+   "turnover_10": 21.109871355232368,
+   "turnover_20": 16.898433119540222,
+   "turnover_50": 9.658446682475684,
+   "max_not_excluded_20": 80.0
+  },
+  "0.99": {
+   "turnover_5": 11.076641728661318,
+   "turnover_10": 9.431755157726895,
+   "turnover_20": 7.52828987162848,
+   "turnover_50": 4.293396421039597,
+   "max_not_excluded_20": 46.0
+  }
+ },
+ "contested_share_vs_log2_models": {
+  "points_per_doubling": 10.028185611161167,
+  "intercept": 4.228862684498104,
+  "r2": 0.9979537018279259
+ },
+ "digit_mass_screening": {
+  "models_above_0.99": 30,
+  "lowest_model": "mistral_small_24b",
+  "lowest_model_mean": 0.9596483566710492,
+  "min_mean_all_samples": 0.9596483566710492,
+  "min_single_rating": 0.9077325084362352,
+  "min_single_rating_screening": 0.9122116025945676
+ }
+}

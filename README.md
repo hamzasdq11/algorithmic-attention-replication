@@ -1,12 +1,16 @@
 # Replication package: Algorithmic attention under model uncertainty
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25503893.svg)](https://doi.org/10.5281/zenodo.25503893)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25503892.svg)](https://doi.org/10.5281/zenodo.25503892)
+
+**Version 1.1.0.** See [`CHANGELOG.md`](CHANGELOG.md) for what changed and [`PROVENANCE.md`](PROVENANCE.md) for which analyses were frozen and which were added after the results were known.
 
 Data, code and results for
 
 > Siddiqui, M. H. (2026). *Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings.* Manuscript.
 
-The package reproduces every number, table and figure in the paper from the model ratings. No model inference is needed: the ratings were collected in October 2026, and this paper analyses them.
+The package recomputes the results of Studies 1–5, the held-out replication, the robustness analyses and the post hoc checks from the model ratings. No model inference is needed: the ratings were collected in October 2026, and this paper analyses them.
+
+Two things are taken as given and not recomputed: which models passed the precursor study's qualification checks (recorded in `code/revision.py` and used for the nested sets of Section 4.6), and the timestamps and hashes in `protocol/`.
 
 ## Quick start
 
@@ -15,7 +19,7 @@ pip install -r requirements.txt
 python replicate.py --check
 ```
 
-The script verifies the frozen code hashes, runs the analysis on both samples, writes everything to `reproduced/`, and compares the new results with the published ones in `results/`. A full run takes about ten minutes on a laptop. On the author's machine every published value was reproduced exactly: all 5,754 values in the JSON result files and all 22 CSV tables, byte for byte.
+The script verifies the frozen code hashes, runs the analysis on both samples and then the post hoc scripts, writes everything to `reproduced/`, and compares the new results with the published ones in `results/`. The two tiers are reported separately. The last step compares 76 numbers printed in the paper (Section 4.8, Table 4 and the other values added in v1.1.0) with the computed results. A full run takes about ten minutes on a laptop.
 
 ## What is in the package
 
@@ -27,9 +31,10 @@ The script verifies the frozen code hashes, runs the analysis on both samples, w
 | `data/prompts.csv` | The 32 prompt templates (16 stems × neutral or rubric wording). `{narrative}` marks where the complaint text was inserted. |
 | `data/free_answer/` | Free-text answers of the 12 held-out models on a 50-complaint subset (used for the readout check). |
 | `data/raw/` | The per-model score files as written by the scoring runs, zipped: all seven next-token logits and probabilities for digits 1–7, the expected digit, the greedy digit, digit mass, seed and timestamp for every rating. |
-| `code/` | The analysis code, unchanged from the runs reported in the paper, with `FROZEN_HASHES.txt`. |
-| `results/` | The published outputs: `screening`, `held_out`, `screening12` (the 12 held-out models on the screening sample), and `revision` (analyses added in revision). |
-| `figures/` | The five figures (PDF and PNG). |
+| `code/` | The v1.0.0 analysis code, unchanged, with `FROZEN_HASHES.txt`. |
+| `posthoc/` | Post hoc scripts added in v1.1.0, and the check of printed values. Not part of the frozen analysis. |
+| `results/` | The published outputs: `screening`, `held_out`, `screening12` (the 12 held-out models on the screening sample), `revision` (robustness analyses of Sections 4.6 and 4.7 and Appendix C), and `posthoc` (added in v1.1.0). |
+| `figures/` | The six figures (PDF and PNG). In the paper, `conceptual_model` is Fig. 1 and `fig1_…` to `fig5_…` are Figs. 2 to 6. |
 | `protocol/` | The record behind Table 1 of the paper (see below). |
 | `scripts/fetch_narratives.py` | Joins the public complaint narratives to `data/complaints.csv` by ID. |
 
@@ -52,7 +57,7 @@ Screening: 31 models × 32 prompts × 250 complaints = 248,000 ratings. Held-out
 
 ## How the analysis was frozen
 
-`code/FROZEN_HASHES.txt` holds the SHA-256 hashes of `core.py`, `analysis.py` and `load.py`, taken before these files were run on the held-out sample and the matched 12-model screening subset. `replicate.py` checks the hashes and stops if any file differs. `addendum.py` and `revision.py` were written afterwards and are labelled as post-freeze in their headers and in the paper. The scripts were written for the author's workspace; `replicate.py` redirects their two data paths to `data/` and changes nothing else.
+`code/FROZEN_HASHES.txt` holds the SHA-256 hashes of `core.py`, `analysis.py` and `load.py`, taken before these files were run on the held-out sample and the matched 12-model screening subset. `replicate.py` checks the hashes and stops if any file differs. `addendum.py` and `revision.py` were written afterwards and are labelled as post-freeze in their headers and in the paper. The scripts in `posthoc/` were written later still, after all main results were known. [`PROVENANCE.md`](PROVENANCE.md) sets out the full order. The scripts were written for the author's workspace; `replicate.py` redirects their two data paths to `data/` and changes nothing else.
 
 ## The protocol record (`protocol/`)
 
@@ -74,21 +79,21 @@ The CFPB can withdraw a narrative after publication; the script lists any ID who
 
 ## Software
 
-Tested with Python 3.13, numpy 2.5, pandas 3.0, scipy 1.18 and matplotlib 3.11. Any recent versions should work; `scipy.optimize.milp` needs scipy 1.9 or later. Random seeds are fixed in the code (20261221, 20261222, 20261223).
+Tested with Python 3.13, numpy 2.5, pandas 3.0, scipy 1.18 and matplotlib 3.11. Any recent versions should work; `scipy.optimize.milp` needs scipy 1.9 or later. Random seeds are fixed in the code (20261221 to 20261225).
 
 ## Licences
 
 - Data, results, figures and documentation: [CC BY 4.0](LICENSE-DATA.md).
-- Code (`code/`, `replicate.py`, `scripts/`): [MIT](LICENSE).
+- Code (`code/`, `posthoc/*.py`, `figures/*.py`, `replicate.py`, `scripts/`): [MIT](LICENSE).
 - The complaint IDs and product categories come from the CFPB Consumer Complaint Database, a public US government dataset.
 
 ## Citation
 
 Please cite the paper and this package:
 
-> Siddiqui, M. H. (2026). *Replication package for: Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25503893
+> Siddiqui, M. H. (2026). *Replication package for: Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings* (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25503892
 
-The DOI above identifies version 1.0.0, the files analysed in the paper. https://doi.org/10.5281/zenodo.25503892 always resolves to the latest version. Citation details are also in [`CITATION.cff`](CITATION.cff).
+This DOI always resolves to the latest version. Each version also has its own DOI, shown on its Zenodo page; version 1.0.0 is https://doi.org/10.5281/zenodo.25503893. Citation details are also in [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

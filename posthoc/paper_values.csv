@@ -1,0 +1,77 @@
+section,quantity,reported,result_file,path,scale,decimals
+3.4,Models with mean digit mass above 0.99,30,supplementary_values.json,digit_mass_screening/models_above_0.99,1,0
+3.4,Lowest model mean digit mass,0.96,supplementary_values.json,digit_mass_screening/lowest_model_mean,1,2
+3.4,Minimum digit mass of any rating,0.91,supplementary_values.json,digit_mass_screening/min_single_rating,1,2
+4,"Variance share (%), complaint, screening",56.4,supplementary_values.json,variance_shares_percent/screening/complaint,1,1
+4,"Variance share (%), model, screening",12.7,supplementary_values.json,variance_shares_percent/screening/model,1,1
+4,"Variance share (%), complaint_x_model, screening",21.6,supplementary_values.json,variance_shares_percent/screening/complaint_x_model,1,1
+4,"Variance share (%), model_x_prompt, screening",2.0,supplementary_values.json,variance_shares_percent/screening/model_x_prompt,1,1
+4,"Variance share (%), residual, screening",6.3,supplementary_values.json,variance_shares_percent/screening/residual,1,1
+5,"Variance share (%), complaint, held_out",60.8,supplementary_values.json,variance_shares_percent/held_out/complaint,1,1
+5,"Variance share (%), model, held_out",10.4,supplementary_values.json,variance_shares_percent/held_out/model,1,1
+5,"Variance share (%), complaint_x_model, held_out",19.4,supplementary_values.json,variance_shares_percent/held_out/complaint_x_model,1,1
+4,"Variance share (%), other prompt terms, screening",1.1,supplementary_values.json,variance_shares_percent/screening/prompt+variance_shares_percent/screening/complaint_x_prompt,1,1
+4.1,"Contested share, points per doubling of models",10,supplementary_values.json,contested_share_vs_log2_models/points_per_doubling,1,0
+4.1,Log-linear fit R2,0.998,supplementary_values.json,contested_share_vs_log2_models/r2,1,3
+Table 4,"rho 0.70, turnover_5 (%)",59,supplementary_values.json,table4_percent/0.70/turnover_5,1,0
+Table 4,"rho 0.70, turnover_10 (%)",52,supplementary_values.json,table4_percent/0.70/turnover_10,1,0
+Table 4,"rho 0.70, turnover_20 (%)",42,supplementary_values.json,table4_percent/0.70/turnover_20,1,0
+Table 4,"rho 0.70, turnover_50 (%)",25,supplementary_values.json,table4_percent/0.70/turnover_50,1,0
+Table 4,"rho 0.70, max_not_excluded_20 (%)",100,supplementary_values.json,table4_percent/0.70/max_not_excluded_20,1,0
+Table 4,"rho 0.80, turnover_5 (%)",49,supplementary_values.json,table4_percent/0.80/turnover_5,1,0
+Table 4,"rho 0.80, turnover_10 (%)",42,supplementary_values.json,table4_percent/0.80/turnover_10,1,0
+Table 4,"rho 0.80, turnover_20 (%)",34,supplementary_values.json,table4_percent/0.80/turnover_20,1,0
+Table 4,"rho 0.80, turnover_50 (%)",20,supplementary_values.json,table4_percent/0.80/turnover_50,1,0
+Table 4,"rho 0.80, max_not_excluded_20 (%)",100,supplementary_values.json,table4_percent/0.80/max_not_excluded_20,1,0
+Table 4,"rho 0.90, turnover_5 (%)",35,supplementary_values.json,table4_percent/0.90/turnover_5,1,0
+Table 4,"rho 0.90, turnover_10 (%)",30,supplementary_values.json,table4_percent/0.90/turnover_10,1,0
+Table 4,"rho 0.90, turnover_20 (%)",24,supplementary_values.json,table4_percent/0.90/turnover_20,1,0
+Table 4,"rho 0.90, turnover_50 (%)",14,supplementary_values.json,table4_percent/0.90/turnover_50,1,0
+Table 4,"rho 0.90, max_not_excluded_20 (%)",100,supplementary_values.json,table4_percent/0.90/max_not_excluded_20,1,0
+Table 4,"rho 0.95, turnover_5 (%)",25,supplementary_values.json,table4_percent/0.95/turnover_5,1,0
+Table 4,"rho 0.95, turnover_10 (%)",21,supplementary_values.json,table4_percent/0.95/turnover_10,1,0
+Table 4,"rho 0.95, turnover_20 (%)",17,supplementary_values.json,table4_percent/0.95/turnover_20,1,0
+Table 4,"rho 0.95, turnover_50 (%)",10,supplementary_values.json,table4_percent/0.95/turnover_50,1,0
+Table 4,"rho 0.95, max_not_excluded_20 (%)",80,supplementary_values.json,table4_percent/0.95/max_not_excluded_20,1,0
+Table 4,"rho 0.99, turnover_5 (%)",11,supplementary_values.json,table4_percent/0.99/turnover_5,1,0
+Table 4,"rho 0.99, turnover_10 (%)",9,supplementary_values.json,table4_percent/0.99/turnover_10,1,0
+Table 4,"rho 0.99, turnover_20 (%)",8,supplementary_values.json,table4_percent/0.99/turnover_20,1,0
+Table 4,"rho 0.99, turnover_50 (%)",4,supplementary_values.json,table4_percent/0.99/turnover_50,1,0
+Table 4,"rho 0.99, max_not_excluded_20 (%)",46,supplementary_values.json,table4_percent/0.99/max_not_excluded_20,1,0
+4.8,"Within-model split-half turnover (%), screening",4.7,robustness_checks.json,screening/O1/within_mean,100,1
+4.8,"Within-model split-half turnover (%), held_out",4.4,robustness_checks.json,held_out/O1/within_mean,100,1
+4.8,"Between-model split-half turnover (%), screening",33.0,robustness_checks.json,screening/O1/between,100,1
+4.8,"Between-model split-half turnover (%), held_out",33.6,robustness_checks.json,held_out/O1/between,100,1
+4.8,"Difference (points), screening",28,robustness_checks.json,screening/O1/excess,100,0
+4.8,"Difference (points), held_out",29,robustness_checks.json,held_out/O1/excess,100,0
+4.8,"Difference, CI low, screening",24,robustness_checks.json,screening/O1/excess_ci/0,100,0
+4.8,"Difference, CI low, held_out",24,robustness_checks.json,held_out/O1/excess_ci/0,100,0
+4.8,"Difference, CI high, screening",33,robustness_checks.json,screening/O1/excess_ci/1,100,0
+4.8,"Difference, CI high, held_out",34,robustness_checks.json,held_out/O1/excess_ci/1,100,0
+4.8,"Outside other model's top 30% (%), screening",18,robustness_checks.json,screening/O2/beyond_30pct,100,0
+4.8,"Outside other model's top 30% (%), held_out",19,robustness_checks.json,held_out/O2/beyond_30pct,100,0
+4.8,"In other model's bottom half (%), screening",7,robustness_checks.json,screening/O2/bottom_half,100,0
+4.8,"In other model's bottom half (%), held_out",6,robustness_checks.json,held_out/O2/bottom_half,100,0
+4.8,"Top 10% for one, bottom half for another (%), screening",18,robustness_checks.json,screening/O2/pool_top10_and_bottomhalf,100,0
+4.8,"Top 10% for one, bottom half for another (%), held_out",12,robustness_checks.json,held_out/O2/pool_top10_and_bottomhalf,100,0
+4.8,"3-model panel, contested cases found (%), screening",36,robustness_checks.json,screening/O3/3/recall,100,0
+4.8,"3-model panel, contested cases found (%), held_out",45,robustness_checks.json,held_out/O3/3/recall,100,0
+4.8,"3-model panel, complaints flagged (%), screening",20,robustness_checks.json,screening/O3/3/flagged_share,100,0
+4.8,"3-model panel, complaints flagged (%), held_out",20,robustness_checks.json,held_out/O3/3/flagged_share,100,0
+4.8,"5-model panel, contested cases found (%), screening",50,robustness_checks.json,screening/O3/5/recall,100,0
+4.8,"5-model panel, contested cases found (%), held_out",62,robustness_checks.json,held_out/O3/5/recall,100,0
+4.8,"5-model panel, complaints flagged (%), screening",27,robustness_checks.json,screening/O3/5/flagged_share,100,0
+4.8,"5-model panel, complaints flagged (%), held_out",28,robustness_checks.json,held_out/O3/5/flagged_share,100,0
+4.8,"Median rank correlation of score and length, screening",0.58,robustness_checks.json,screening/O4/rho_median,1,2
+4.8,"Median rank correlation of score and length, held_out",0.57,robustness_checks.json,held_out/O4/rho_median,1,2
+4.8,"Mean turnover (%), screening",33,robustness_checks.json,screening/O4/turnover_raw,100,0
+4.8,"Mean turnover (%), held_out",34,robustness_checks.json,held_out/O4/turnover_raw,100,0
+4.8,"Mean turnover, length removed (%), screening",37,robustness_checks.json,screening/O4/turnover_len_adj,100,0
+4.8,"Mean turnover, length removed (%), held_out",39,robustness_checks.json,held_out/O4/turnover_len_adj,100,0
+4.8,"Relief difference, pooled, adjusted (points)",3.3,relief.json,pooled/P1/adj,100,1
+4.8,"Relief difference, CI low",-4.5,relief.json,pooled/P1/ci95/0,100,1
+4.8,"Relief difference, CI high",10.5,relief.json,pooled/P1/ci95/1,100,1
+4.8,"AUC of selection frequency for relief, pooled",0.52,relief.json,pooled/P2/auc,1,2
+4.8,"p, spread of queue relief rates, screening",0.33,relief.json,screening/P3/p,1,2
+4.8,"p, spread of queue relief rates, held_out",0.59,relief.json,held_out/P3/p,1,2
+4.8,"Detectable relief difference, 80% power (points)",11,relief.json,pooled/P1/mde80,100,0
