@@ -1,0 +1,957 @@
+{
+ "session_id": "20261017T120338Z",
+ "started_utc": "2026-10-17T12:03:38Z",
+ "arm": "repilot",
+ "argv": [
+  "kit2/kaggle/run_session.py",
+  "--arm",
+  "repilot",
+  "--models",
+  "all",
+  "--hours",
+  "70",
+  "--out",
+  "/home/run/out2",
+  "--allow-other-gpu",
+  "--batch-tokens",
+  "32768",
+  "--max-batch",
+  "64",
+  "--dtype",
+  "bfloat16",
+  "--smoke",
+  "--template-rule"
+ ],
+ "hours": 70.0,
+ "kit_root": "/home/run/kit2",
+ "out": "/home/run/out2",
+ "steps": [
+  {
+   "utc": "2026-10-17T12:03:38Z",
+   "text": "Session 20261017T120338Z: arm repilot (then reversed_scale, content_free), kit stage repilot, deadline in 70.0 h; outputs in /home/run/out2"
+  },
+  {
+   "utc": "2026-10-17T12:03:38Z",
+   "text": "Restore: no earlier output attached (starting fresh)"
+  },
+  {
+   "utc": "2026-10-17T12:03:39Z",
+   "text": "Versions: python 3.10.20, torch 2.11.0, transformers 5.16.1, accelerate 1.14.0, huggingface_hub 1.29.0"
+  },
+  {
+   "utc": "2026-10-17T12:03:39Z",
+   "text": "GPUs: ['NVIDIA A100-PCIE-40GB', 'NVIDIA A100-PCIE-40GB']"
+  },
+  {
+   "utc": "2026-10-17T12:03:50Z",
+   "text": "Hugging Face access: all 16 model(s) reachable."
+  },
+  {
+   "utc": "2026-10-17T12:03:50Z",
+   "text": "Free disk for model weights: 213 GB"
+  },
+  {
+   "utc": "2026-10-17T12:03:50Z",
+   "text": "[glm4_32b] 0 of 8420 rows present; starting (zai-org/GLM-4-32B-0414)."
+  },
+  {
+   "utc": "2026-10-17T12:08:33Z",
+   "text": "[glm4_32b] smoke test passed: template check True, digit mass min 0.9998707059162931, median 0.999941637361187; commit 077b5c2f5c43bd3239fd605a0600229e8facbd4a"
+  },
+  {
+   "utc": "2026-10-17T12:08:33Z",
+   "text": "[glm4_32b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T12:09:56Z",
+   "text": "[glm4_32b] out of GPU memory; retrying once with --batch-tokens 16384 (logged: batches after this point differ from an uninterrupted run)."
+  },
+  {
+   "utc": "2026-10-17T12:44:06Z",
+   "text": "[glm4_32b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T12:44:59Z",
+   "text": "[glm4_32b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T12:46:02Z",
+   "text": "[glm4_32b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T12:46:02Z",
+   "text": "[glm4_32b] deleted downloaded weights (/home/hf/hub/models--zai-org--GLM-4-32B-0414)."
+  },
+  {
+   "utc": "2026-10-17T12:46:02Z",
+   "text": "[exaone4_32b] 0 of 8420 rows present; starting (LGAI-EXAONE/EXAONE-4.0-32B)."
+  },
+  {
+   "utc": "2026-10-17T12:50:34Z",
+   "text": "[exaone4_32b] smoke test passed: template check True, digit mass min 0.999837419891064, median 0.9999628032486746; commit a1d54d1c148c30881ed27e035b650da489b51b92"
+  },
+  {
+   "utc": "2026-10-17T12:50:34Z",
+   "text": "[exaone4_32b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T13:24:44Z",
+   "text": "[exaone4_32b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T13:25:26Z",
+   "text": "[exaone4_32b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T13:26:29Z",
+   "text": "[exaone4_32b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T13:26:30Z",
+   "text": "[exaone4_32b] deleted downloaded weights (/home/hf/hub/models--LGAI-EXAONE--EXAONE-4.0-32B)."
+  },
+  {
+   "utc": "2026-10-17T13:26:30Z",
+   "text": "[yi15_34b] 0 of 8420 rows present; starting (01-ai/Yi-1.5-34B-Chat)."
+  },
+  {
+   "utc": "2026-10-17T13:31:30Z",
+   "text": "[yi15_34b] smoke test passed: template check True, digit mass min 0.9999969946047862, median 0.9999988522673618; commit fa4ffba162f20948bf77c2a30eca952bf0812b7f"
+  },
+  {
+   "utc": "2026-10-17T13:31:30Z",
+   "text": "[yi15_34b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T13:32:39Z",
+   "text": "[yi15_34b] out of GPU memory; retrying once with --batch-tokens 16384 (logged: batches after this point differ from an uninterrupted run)."
+  },
+  {
+   "utc": "2026-10-17T14:11:17Z",
+   "text": "[yi15_34b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T14:12:11Z",
+   "text": "[yi15_34b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T14:13:20Z",
+   "text": "[yi15_34b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T14:13:21Z",
+   "text": "[yi15_34b] deleted downloaded weights (/home/hf/hub/models--01-ai--Yi-1.5-34B-Chat)."
+  },
+  {
+   "utc": "2026-10-17T14:13:21Z",
+   "text": "[mistral_small_24b] 0 of 8420 rows present; starting (mistralai/Mistral-Small-24B-Instruct-2501)."
+  },
+  {
+   "utc": "2026-10-17T14:16:46Z",
+   "text": "[mistral_small_24b] smoke test passed: template check True, digit mass min 0.9572178136445808, median 0.9598117934389923; commit 9527884be6e5616bdd54de542f9ae13384489724"
+  },
+  {
+   "utc": "2026-10-17T14:16:46Z",
+   "text": "[mistral_small_24b] NOTE: the chat template inserts today's date, so inputs differ from day to day; record the run dates (or pass a fixed date) before the registration."
+  },
+  {
+   "utc": "2026-10-17T14:16:46Z",
+   "text": "[mistral_small_24b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T14:46:47Z",
+   "text": "[mistral_small_24b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T14:47:24Z",
+   "text": "[mistral_small_24b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T14:48:26Z",
+   "text": "[mistral_small_24b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T14:48:26Z",
+   "text": "[mistral_small_24b] deleted downloaded weights (/home/hf/hub/models--mistralai--Mistral-Small-24B-Instruct-2501)."
+  },
+  {
+   "utc": "2026-10-17T14:48:26Z",
+   "text": "[gemma4_31b] 0 of 8420 rows present; starting (google/gemma-4-31B-it)."
+  },
+  {
+   "utc": "2026-10-17T14:53:01Z",
+   "text": "[gemma4_31b] smoke test passed: template check False, digit mass min 0.9999956857182097, median 0.9999975993550482; commit 842da3794eaa0b77d5f08bae87a17459d91ff475"
+  },
+  {
+   "utc": "2026-10-17T14:53:01Z",
+   "text": "[gemma4_31b] template check False, as declared in the models file (with thinking off, the template's generation prompt ends with an empty thought block (<|channel>thought\\n<channel|>), which its rendering of a finished reply leaves out; our input is the model's own non-thinking generation format); scored in its generation format."
+  },
+  {
+   "utc": "2026-10-17T14:53:01Z",
+   "text": "[gemma4_31b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T14:55:49Z",
+   "text": "[gemma4_31b] out of GPU memory; retrying once with --batch-tokens 16384 (logged: batches after this point differ from an uninterrupted run)."
+  },
+  {
+   "utc": "2026-10-17T15:33:08Z",
+   "text": "[gemma4_31b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T15:33:55Z",
+   "text": "[gemma4_31b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T15:35:06Z",
+   "text": "[gemma4_31b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T15:35:06Z",
+   "text": "[gemma4_31b] deleted downloaded weights (/home/hf/hub/models--google--gemma-4-31B-it)."
+  },
+  {
+   "utc": "2026-10-17T15:35:07Z",
+   "text": "[aya_expanse_32b] 0 of 8420 rows present; starting (CohereLabs/aya-expanse-32b)."
+  },
+  {
+   "utc": "2026-10-17T15:40:35Z",
+   "text": "[aya_expanse_32b] smoke test passed: template check True, digit mass min 0.9999812215051668, median 0.9999984757790336; commit b306ea27e360683b50c005d7fcbad6a242317910"
+  },
+  {
+   "utc": "2026-10-17T15:40:35Z",
+   "text": "[aya_expanse_32b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T15:42:27Z",
+   "text": "[aya_expanse_32b] out of GPU memory; retrying once with --batch-tokens 16384 (logged: batches after this point differ from an uninterrupted run)."
+  },
+  {
+   "utc": "2026-10-17T16:15:12Z",
+   "text": "[aya_expanse_32b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T16:16:03Z",
+   "text": "[aya_expanse_32b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T16:17:15Z",
+   "text": "[aya_expanse_32b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T16:17:15Z",
+   "text": "[aya_expanse_32b] deleted downloaded weights (/home/hf/hub/models--CohereLabs--aya-expanse-32b)."
+  },
+  {
+   "utc": "2026-10-17T16:17:15Z",
+   "text": "[command_r_32b] 0 of 8420 rows present; starting (CohereLabs/c4ai-command-r-08-2024)."
+  },
+  {
+   "utc": "2026-10-17T16:22:43Z",
+   "text": "[command_r_32b] smoke test passed: template check True, digit mass min 0.9999315971907553, median 0.9999470743397662; commit dc835b893cd3fb8f14b24970dbc2a0a6d3c22ee3"
+  },
+  {
+   "utc": "2026-10-17T16:22:43Z",
+   "text": "[command_r_32b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T16:24:36Z",
+   "text": "[command_r_32b] out of GPU memory; retrying once with --batch-tokens 16384 (logged: batches after this point differ from an uninterrupted run)."
+  },
+  {
+   "utc": "2026-10-17T16:57:20Z",
+   "text": "[command_r_32b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T16:58:11Z",
+   "text": "[command_r_32b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T16:59:23Z",
+   "text": "[command_r_32b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T16:59:23Z",
+   "text": "[command_r_32b] deleted downloaded weights (/home/hf/hub/models--CohereLabs--c4ai-command-r-08-2024)."
+  },
+  {
+   "utc": "2026-10-17T16:59:23Z",
+   "text": "[falcon_h1_34b] 0 of 8420 rows present; starting (tiiuae/Falcon-H1-34B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T17:04:15Z",
+   "text": "[falcon_h1_34b] smoke test FAILED (exit 1); see PRIVATE_smoke_repilot_falcon_h1_34b.txt. Skipped."
+  },
+  {
+   "utc": "2026-10-17T17:04:15Z",
+   "text": "[granite4_h_small] 0 of 8420 rows present; starting (ibm-granite/granite-4.0-h-small)."
+  },
+  {
+   "utc": "2026-10-17T17:08:51Z",
+   "text": "[granite4_h_small] smoke test FAILED (exit 1); see PRIVATE_smoke_repilot_granite4_h_small.txt. Skipped."
+  },
+  {
+   "utc": "2026-10-17T17:08:51Z",
+   "text": "[ernie45_21b] 0 of 8420 rows present; starting (baidu/ERNIE-4.5-21B-A3B-PT)."
+  },
+  {
+   "utc": "2026-10-17T17:12:30Z",
+   "text": "[ernie45_21b] smoke test passed: template check True, digit mass min 0.9999113150412948, median 0.9999462904609971; commit 87db95487941cb39592ee0abca3b9155a6d19c5c"
+  },
+  {
+   "utc": "2026-10-17T17:12:30Z",
+   "text": "[ernie45_21b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T17:19:27Z",
+   "text": "[ernie45_21b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T17:19:45Z",
+   "text": "[ernie45_21b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T17:20:08Z",
+   "text": "[ernie45_21b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T17:20:08Z",
+   "text": "[ernie45_21b] deleted downloaded weights (/home/hf/hub/models--baidu--ERNIE-4.5-21B-A3B-PT)."
+  },
+  {
+   "utc": "2026-10-17T17:20:08Z",
+   "text": "[mistral_small_22b] 0 of 8420 rows present; starting (mistralai/Mistral-Small-Instruct-2409)."
+  },
+  {
+   "utc": "2026-10-17T17:23:24Z",
+   "text": "[mistral_small_22b] smoke test passed: template check False, digit mass min 0.9996646295954111, median 0.9999483082758913; commit 4600506f6b13c7ef89e61a54263f4c9bf483de30"
+  },
+  {
+   "utc": "2026-10-17T17:23:36Z",
+   "text": "[mistral_small_22b] template rule: reply_lead ' ' makes the template check pass; kept."
+  },
+  {
+   "utc": "2026-10-17T17:23:36Z",
+   "text": "[mistral_small_22b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T17:50:37Z",
+   "text": "[mistral_small_22b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T17:51:11Z",
+   "text": "[mistral_small_22b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T17:51:59Z",
+   "text": "[mistral_small_22b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T17:52:00Z",
+   "text": "[mistral_small_22b] deleted downloaded weights (/home/hf/hub/models--mistralai--Mistral-Small-Instruct-2409)."
+  },
+  {
+   "utc": "2026-10-17T17:52:00Z",
+   "text": "[olmo2_32b] 0 of 8420 rows present; starting (allenai/OLMo-2-0325-32B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T17:56:33Z",
+   "text": "[olmo2_32b] smoke test passed: template check True, digit mass min 0.9978387034734401, median 0.9993245432272431; commit b96024342a77a69aa0dda815c3454a671f477463"
+  },
+  {
+   "utc": "2026-10-17T17:56:33Z",
+   "text": "[olmo2_32b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T18:24:29Z",
+   "text": "[olmo2_32b] out of GPU memory; retrying once with --batch-tokens 16384 (logged: batches after this point differ from an uninterrupted run)."
+  },
+  {
+   "utc": "2026-10-17T18:31:53Z",
+   "text": "[olmo2_32b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T18:32:33Z",
+   "text": "[olmo2_32b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T18:33:35Z",
+   "text": "[olmo2_32b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T18:33:35Z",
+   "text": "[olmo2_32b] deleted downloaded weights (/home/hf/hub/models--allenai--OLMo-2-0325-32B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T18:33:35Z",
+   "text": "[phi3_medium_14b] 0 of 8420 rows present; starting (microsoft/Phi-3-medium-4k-instruct)."
+  },
+  {
+   "utc": "2026-10-17T18:35:45Z",
+   "text": "[phi3_medium_14b] smoke test passed: template check True, digit mass min 0.9998458507695526, median 0.9999284553750022; commit 48d87cd5e0523b430d77e93becd3655cd6897230"
+  },
+  {
+   "utc": "2026-10-17T18:35:45Z",
+   "text": "[phi3_medium_14b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T18:54:32Z",
+   "text": "[phi3_medium_14b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T18:54:56Z",
+   "text": "[phi3_medium_14b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T18:55:32Z",
+   "text": "[phi3_medium_14b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T18:55:33Z",
+   "text": "[phi3_medium_14b] deleted downloaded weights (/home/hf/hub/models--microsoft--Phi-3-medium-4k-instruct)."
+  },
+  {
+   "utc": "2026-10-17T18:55:33Z",
+   "text": "[deepseek_v2_lite] 0 of 8420 rows present; starting (deepseek-ai/DeepSeek-V2-Lite-Chat)."
+  },
+  {
+   "utc": "2026-10-17T18:57:59Z",
+   "text": "[deepseek_v2_lite] smoke test passed: template check False, digit mass min 0.9994742624668714, median 0.9997613165801484; commit 85864749cd611b4353ce1decdb286193298f64c7"
+  },
+  {
+   "utc": "2026-10-17T18:58:10Z",
+   "text": "[deepseek_v2_lite] template rule: reply_lead ' ' makes the template check pass; kept."
+  },
+  {
+   "utc": "2026-10-17T18:58:10Z",
+   "text": "[deepseek_v2_lite] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T19:05:02Z",
+   "text": "[deepseek_v2_lite] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T19:05:19Z",
+   "text": "[deepseek_v2_lite] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T19:05:40Z",
+   "text": "[deepseek_v2_lite] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T19:05:40Z",
+   "text": "[deepseek_v2_lite] deleted downloaded weights (/home/hf/hub/models--deepseek-ai--DeepSeek-V2-Lite-Chat)."
+  },
+  {
+   "utc": "2026-10-17T19:05:40Z",
+   "text": "[stablelm2_12b] 0 of 8420 rows present; starting (stabilityai/stablelm-2-12b-chat)."
+  },
+  {
+   "utc": "2026-10-17T19:07:36Z",
+   "text": "[stablelm2_12b] smoke test passed: template check True, digit mass min 0.9999999999335643, median 0.9999999999958007; commit b6b62cd451b84e848514c00fafa66d9ead9297c5"
+  },
+  {
+   "utc": "2026-10-17T19:07:36Z",
+   "text": "[stablelm2_12b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T19:21:25Z",
+   "text": "[stablelm2_12b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T19:21:47Z",
+   "text": "[stablelm2_12b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T19:22:17Z",
+   "text": "[stablelm2_12b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T19:22:17Z",
+   "text": "[stablelm2_12b] deleted downloaded weights (/home/hf/hub/models--stabilityai--stablelm-2-12b-chat)."
+  },
+  {
+   "utc": "2026-10-17T19:22:17Z",
+   "text": "[apertus_8b] 0 of 8420 rows present; starting (swiss-ai/Apertus-8B-Instruct-2509)."
+  },
+  {
+   "utc": "2026-10-17T19:23:41Z",
+   "text": "[apertus_8b] smoke test passed: template check True, digit mass min 0.9905680504099467, median 0.9927794760659825; commit b946d40447b2b597999b9c86d44bee0b452c919f"
+  },
+  {
+   "utc": "2026-10-17T19:23:41Z",
+   "text": "[apertus_8b] NOTE: the chat template inserts today's date, so inputs differ from day to day; record the run dates (or pass a fixed date) before the registration."
+  },
+  {
+   "utc": "2026-10-17T19:23:42Z",
+   "text": "[apertus_8b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T19:37:21Z",
+   "text": "[apertus_8b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T19:37:42Z",
+   "text": "[apertus_8b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T19:38:13Z",
+   "text": "[apertus_8b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T19:38:13Z",
+   "text": "[apertus_8b] deleted downloaded weights (/home/hf/hub/models--swiss-ai--Apertus-8B-Instruct-2509)."
+  }
+ ],
+ "models": {
+  "glm4_32b": {
+   "repo_id": "zai-org/GLM-4-32B-0414",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     " end]\n\nReply with one digit from 1 to 7.<|assistant|>\nScore:",
+     " end]\n\nReply with one digit from 1 to 7.<|assistant|>\nScore:"
+    ],
+    "digit_mass_min": 0.9998707059162931,
+    "digit_mass_median": 0.999941637361187,
+    "n_rows": 6,
+    "commit": "077b5c2f5c43bd3239fd605a0600229e8facbd4a",
+    "exit_code": 0
+   },
+   "batch_tokens_retry": 16384,
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "077b5c2f5c43bd3239fd605a0600229e8facbd4a",
+   "seconds_scoring_last_run": 1973.4213864803314
+  },
+  "exaone4_32b": {
+   "repo_id": "LGAI-EXAONE/EXAONE-4.0-32B",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "1 to 7.[|endofturn|]\n[|assistant|]\n<think>\n\n</think>\n\nScore:",
+     "1 to 7.[|endofturn|]\n[|assistant|]\n<think>\n\n</think>\n\nScore:"
+    ],
+    "digit_mass_min": 0.999837419891064,
+    "digit_mass_median": 0.9999628032486746,
+    "n_rows": 6,
+    "commit": "a1d54d1c148c30881ed27e035b650da489b51b92",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "a1d54d1c148c30881ed27e035b650da489b51b92",
+   "seconds_scoring_last_run": 1977.362956047058
+  },
+  "yi15_34b": {
+   "repo_id": "01-ai/Yi-1.5-34B-Chat",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:",
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:"
+    ],
+    "digit_mass_min": 0.9999969946047862,
+    "digit_mass_median": 0.9999988522673618,
+    "n_rows": 6,
+    "commit": "fa4ffba162f20948bf77c2a30eca952bf0812b7f",
+    "exit_code": 0
+   },
+   "batch_tokens_retry": 16384,
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "fa4ffba162f20948bf77c2a30eca952bf0812b7f",
+   "seconds_scoring_last_run": 2247.1081717014313
+  },
+  "mistral_small_24b": {
+   "repo_id": "mistralai/Mistral-Small-24B-Instruct-2501",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": true,
+    "template_tails": [
+     "mplaint end]\n\nReply with one digit from 1 to 7.[/INST]Score:",
+     "mplaint end]\n\nReply with one digit from 1 to 7.[/INST]Score:"
+    ],
+    "digit_mass_min": 0.9572178136445808,
+    "digit_mass_median": 0.9598117934389923,
+    "n_rows": 6,
+    "commit": "9527884be6e5616bdd54de542f9ae13384489724",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "9527884be6e5616bdd54de542f9ae13384489724",
+   "seconds_scoring_last_run": 1703.097596168518
+  },
+  "gemma4_31b": {
+   "repo_id": "google/gemma-4-31B-it",
+   "smoke": {
+    "status": "complete",
+    "template_check": false,
+    "template_uses_date": false,
+    "template_tails": [
+     "to 7.<turn|>\n<|turn>model\n<|channel>thought\n<channel|>Score:",
+     "Reply with one digit from 1 to 7.<turn|>\n<|turn>model\nScore:"
+    ],
+    "digit_mass_min": 0.9999956857182097,
+    "digit_mass_median": 0.9999975993550482,
+    "n_rows": 6,
+    "commit": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "exit_code": 0
+   },
+   "generation_format": "with thinking off, the template's generation prompt ends with an empty thought block (<|channel>thought\\n<channel|>), which its rendering of a finished reply leaves out; our input is the model's own non-thinking generation format",
+   "batch_tokens_retry": 16384,
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "seconds_scoring_last_run": 2161.3081545829773
+  },
+  "aya_expanse_32b": {
+   "repo_id": "CohereLabs/aya-expanse-32b",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "F_TURN_TOKEN|><|START_OF_TURN_TOKEN|><|CHATBOT_TOKEN|>Score:",
+     "F_TURN_TOKEN|><|START_OF_TURN_TOKEN|><|CHATBOT_TOKEN|>Score:"
+    ],
+    "digit_mass_min": 0.9999812215051668,
+    "digit_mass_median": 0.9999984757790336,
+    "n_rows": 6,
+    "commit": "b306ea27e360683b50c005d7fcbad6a242317910",
+    "exit_code": 0
+   },
+   "batch_tokens_retry": 16384,
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "b306ea27e360683b50c005d7fcbad6a242317910",
+   "seconds_scoring_last_run": 1868.808188199997
+  },
+  "command_r_32b": {
+   "repo_id": "CohereLabs/c4ai-command-r-08-2024",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "F_TURN_TOKEN|><|START_OF_TURN_TOKEN|><|CHATBOT_TOKEN|>Score:",
+     "F_TURN_TOKEN|><|START_OF_TURN_TOKEN|><|CHATBOT_TOKEN|>Score:"
+    ],
+    "digit_mass_min": 0.9999315971907553,
+    "digit_mass_median": 0.9999470743397662,
+    "n_rows": 6,
+    "commit": "dc835b893cd3fb8f14b24970dbc2a0a6d3c22ee3",
+    "exit_code": 0
+   },
+   "batch_tokens_retry": 16384,
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "dc835b893cd3fb8f14b24970dbc2a0a6d3c22ee3",
+   "seconds_scoring_last_run": 1867.9448578357697
+  },
+  "falcon_h1_34b": {
+   "repo_id": "tiiuae/Falcon-H1-34B-Instruct",
+   "smoke": {
+    "status": "failed",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:",
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:"
+    ],
+    "digit_mass_min": null,
+    "digit_mass_median": null,
+    "n_rows": 0,
+    "commit": "6e6890e26cba1f58b1e6ee70d654ddf054f9fce8",
+    "exit_code": 1
+   },
+   "status": "failed in smoke test"
+  },
+  "granite4_h_small": {
+   "repo_id": "ibm-granite/granite-4.0-h-small",
+   "smoke": {
+    "status": "failed",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "nd_of_text|>\n<|start_of_role|>assistant<|end_of_role|>Score:",
+     "nd_of_text|>\n<|start_of_role|>assistant<|end_of_role|>Score:"
+    ],
+    "digit_mass_min": null,
+    "digit_mass_median": null,
+    "n_rows": 0,
+    "commit": "b8c0982bab7fde4eb48110f5a069527c008fab39",
+    "exit_code": 1
+   },
+   "status": "failed in smoke test"
+  },
+  "ernie45_21b": {
+   "repo_id": "baidu/ERNIE-4.5-21B-A3B-PT",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "nt end]\n\nReply with one digit from 1 to 7.\nAssistant: Score:",
+     "nt end]\n\nReply with one digit from 1 to 7.\nAssistant: Score:"
+    ],
+    "digit_mass_min": 0.9999113150412948,
+    "digit_mass_median": 0.9999462904609971,
+    "n_rows": 6,
+    "commit": "87db95487941cb39592ee0abca3b9155a6d19c5c",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "87db95487941cb39592ee0abca3b9155a6d19c5c",
+   "seconds_scoring_last_run": 348.8370614051819
+  },
+  "mistral_small_22b": {
+   "repo_id": "mistralai/Mistral-Small-Instruct-2409",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "plaint end]\n\nReply with one digit from 1 to 7.[/INST] Score:",
+     "plaint end]\n\nReply with one digit from 1 to 7.[/INST] Score:"
+    ],
+    "digit_mass_min": 0.999709437756792,
+    "digit_mass_median": 0.9999692665576402,
+    "n_rows": 6,
+    "commit": "4600506f6b13c7ef89e61a54263f4c9bf483de30",
+    "exit_code": 0
+   },
+   "smoke_before_template_rule": {
+    "status": "complete",
+    "template_check": false,
+    "template_uses_date": false,
+    "template_tails": [
+     "mplaint end]\n\nReply with one digit from 1 to 7.[/INST]Score:",
+     "plaint end]\n\nReply with one digit from 1 to 7.[/INST] Score:"
+    ],
+    "digit_mass_min": 0.9996646295954111,
+    "digit_mass_median": 0.9999483082758913,
+    "n_rows": 6,
+    "commit": "4600506f6b13c7ef89e61a54263f4c9bf483de30",
+    "exit_code": 0
+   },
+   "reply_lead": " ",
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "4600506f6b13c7ef89e61a54263f4c9bf483de30",
+   "seconds_scoring_last_run": 1553.1518037319183
+  },
+  "olmo2_32b": {
+   "repo_id": "allenai/OLMo-2-0325-32B-Instruct",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "end]\n\nReply with one digit from 1 to 7.\n<|assistant|>\nScore:",
+     "end]\n\nReply with one digit from 1 to 7.\n<|assistant|>\nScore:"
+    ],
+    "digit_mass_min": 0.9978387034734401,
+    "digit_mass_median": 0.9993245432272431,
+    "n_rows": 6,
+    "commit": "b96024342a77a69aa0dda815c3454a671f477463",
+    "exit_code": 0
+   },
+   "batch_tokens_retry": 16384,
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "b96024342a77a69aa0dda815c3454a671f477463",
+   "seconds_scoring_last_run": 367.46350049972534
+  },
+  "phi3_medium_14b": {
+   "repo_id": "microsoft/Phi-3-medium-4k-instruct",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "eply with one digit from 1 to 7.<|end|>\n<|assistant|>\nScore:",
+     "eply with one digit from 1 to 7.<|end|>\n<|assistant|>\nScore:"
+    ],
+    "digit_mass_min": 0.9998458507695526,
+    "digit_mass_median": 0.9999284553750022,
+    "n_rows": 6,
+    "commit": "48d87cd5e0523b430d77e93becd3655cd6897230",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "48d87cd5e0523b430d77e93becd3655cd6897230",
+   "seconds_scoring_last_run": 1059.0075886249542
+  },
+  "deepseek_v2_lite": {
+   "repo_id": "deepseek-ai/DeepSeek-V2-Lite-Chat",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "t end]\n\nReply with one digit from 1 to 7.\n\nAssistant: Score:",
+     "t end]\n\nReply with one digit from 1 to 7.\n\nAssistant: Score:"
+    ],
+    "digit_mass_min": 0.9998307266006935,
+    "digit_mass_median": 0.9998762278513567,
+    "n_rows": 6,
+    "commit": "85864749cd611b4353ce1decdb286193298f64c7",
+    "exit_code": 0
+   },
+   "smoke_before_template_rule": {
+    "status": "complete",
+    "template_check": false,
+    "template_uses_date": false,
+    "template_tails": [
+     "nt end]\n\nReply with one digit from 1 to 7.\n\nAssistant:Score:",
+     "t end]\n\nReply with one digit from 1 to 7.\n\nAssistant: Score:"
+    ],
+    "digit_mass_min": 0.9994742624668714,
+    "digit_mass_median": 0.9997613165801484,
+    "n_rows": 6,
+    "commit": "85864749cd611b4353ce1decdb286193298f64c7",
+    "exit_code": 0
+   },
+   "reply_lead": " ",
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "85864749cd611b4353ce1decdb286193298f64c7",
+   "seconds_scoring_last_run": 271.2291669845581
+  },
+  "stablelm2_12b": {
+   "repo_id": "stabilityai/stablelm-2-12b-chat",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:",
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:"
+    ],
+    "digit_mass_min": 0.9999999999335643,
+    "digit_mass_median": 0.9999999999958007,
+    "n_rows": 6,
+    "commit": "b6b62cd451b84e848514c00fafa66d9ead9297c5",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "b6b62cd451b84e848514c00fafa66d9ead9297c5",
+   "seconds_scoring_last_run": 753.8534600734711
+  },
+  "apertus_8b": {
+   "repo_id": "swiss-ai/Apertus-8B-Instruct-2509",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": true,
+    "template_tails": [
+     " one digit from 1 to 7.<|user_end|><|assistant_start|>Score:",
+     " one digit from 1 to 7.<|user_end|><|assistant_start|>Score:"
+    ],
+    "digit_mass_min": 0.9905680504099467,
+    "digit_mass_median": 0.9927794760659825,
+    "n_rows": 6,
+    "commit": "b946d40447b2b597999b9c86d44bee0b452c919f",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "b946d40447b2b597999b9c86d44bee0b452c919f",
+   "seconds_scoring_last_run": 738.4189538955688
+  }
+ },
+ "substitutions": [],
+ "reply_leads_set": [
+  "mistral_small_22b",
+  "deepseek_v2_lite"
+ ],
+ "generation_formats": [
+  "gemma4_31b"
+ ],
+ "kit": {
+  "stage": "repilot",
+  "sequences": {
+   "repilot": [
+    "repilot",
+    "reversed_scale",
+    "content_free"
+   ]
+  },
+  "draft": false,
+  "reserve_scored": false,
+  "reserve_models": "config/models_reserve.json",
+  "sample_rows": 250,
+  "sample_columns": [
+   "complaint_id",
+   "stratum",
+   "n_words",
+   "in_explain_arm",
+   "in_content_free",
+   "in_reversed_scale",
+   "narrative"
+  ],
+  "sample_source": "data/dev_aug2025/attempt2_and_fallback/PRIVATE_sample_repilot_attempt2.csv",
+  "design_source": "config/design_dev_aug2025.json",
+  "prompts_source": "config/prompts_repilot_attempt2.json",
+  "manifest": {
+   "created_utc": "2026-10-17T11:42:02Z",
+   "stage": "repilot",
+   "sha256": "7c7d82123f1a92a6b011948621ffd4a9a45db534c22e7fdf82732cebe5487b6f",
+   "problems": []
+  }
+ },
+ "arms": [
+  "repilot",
+  "reversed_scale",
+  "content_free"
+ ],
+ "sample": {
+  "path": "/home/run/kit2/data/PRIVATE_sample_repilot.csv",
+  "sha256": "aca4aa6c2ac2611a921cc350d0535ceadae641726481b0712f9d8470b1e251b8"
+ },
+ "restored_from": [],
+ "restore_actions": [],
+ "versions": {
+  "python": "3.10.20",
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.35",
+  "torch": "2.11.0",
+  "transformers": "5.16.1",
+  "accelerate": "1.14.0",
+  "huggingface_hub": "1.29.0",
+  "numpy": "2.2.6",
+  "tokenizers": "0.23.3"
+ },
+ "gpus": [
+  "NVIDIA A100-PCIE-40GB",
+  "NVIDIA A100-PCIE-40GB"
+ ],
+ "all_complete": false,
+ "finished_utc": "2026-10-17T19:38:13Z",
+ "seconds": 27274.9
+}

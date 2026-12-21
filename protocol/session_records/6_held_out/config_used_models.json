@@ -1,0 +1,90 @@
+[
+ {
+  "model_key": "command_r_32b",
+  "repo_id": "CohereLabs/c4ai-command-r-08-2024",
+  "revision": "dc835b893cd3fb8f14b24970dbc2a0a6d3c22ee3",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "qwen3_32b",
+  "repo_id": "Qwen/Qwen3-32B",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "olmo31_32b",
+  "repo_id": "allenai/Olmo-3.1-32B-Instruct",
+  "revision": "ac0587e4a7744a551c059d8cd17ba220bc940dae",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "ernie45_21b",
+  "repo_id": "baidu/ERNIE-4.5-21B-A3B-PT",
+  "revision": "87db95487941cb39592ee0abca3b9155a6d19c5c",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "yi15_34b",
+  "repo_id": "01-ai/Yi-1.5-34B-Chat",
+  "revision": "fa4ffba162f20948bf77c2a30eca952bf0812b7f",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "falcon3_7b",
+  "repo_id": "tiiuae/Falcon3-7B-Instruct",
+  "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "qwen3_14b",
+  "repo_id": "Qwen/Qwen3-14B",
+  "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "mistral_small_24b",
+  "repo_id": "mistralai/Mistral-Small-24B-Instruct-2501",
+  "revision": "9527884be6e5616bdd54de542f9ae13384489724",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "falcon3_10b",
+  "repo_id": "tiiuae/Falcon3-10B-Instruct",
+  "revision": "8799bc6aec0152757221dc6b272d824642db6202",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "phi4",
+  "repo_id": "microsoft/phi-4",
+  "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "olmo3_7b",
+  "repo_id": "allenai/Olmo-3-7B-Instruct",
+  "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "olmo2_32b",
+  "repo_id": "allenai/OLMo-2-0325-32B-Instruct",
+  "revision": "b96024342a77a69aa0dda815c3454a671f477463",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ }
+]

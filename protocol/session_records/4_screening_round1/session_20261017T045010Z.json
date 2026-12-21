@@ -1,0 +1,627 @@
+{
+ "session_id": "20261017T045010Z",
+ "started_utc": "2026-10-17T04:50:10Z",
+ "arm": "repilot",
+ "argv": [
+  "kit/kaggle/run_session.py",
+  "--arm",
+  "repilot",
+  "--models",
+  "all",
+  "--hours",
+  "70",
+  "--out",
+  "/home/run/out",
+  "--allow-other-gpu",
+  "--batch-tokens",
+  "32768",
+  "--max-batch",
+  "64",
+  "--dtype",
+  "bfloat16",
+  "--smoke",
+  "--template-rule"
+ ],
+ "hours": 70.0,
+ "kit_root": "/home/run/kit",
+ "out": "/home/run/out",
+ "steps": [
+  {
+   "utc": "2026-10-17T04:50:10Z",
+   "text": "Session 20261017T045010Z: arm repilot (then reversed_scale, content_free), kit stage repilot, deadline in 70.0 h; outputs in /home/run/out"
+  },
+  {
+   "utc": "2026-10-17T04:50:10Z",
+   "text": "Restore: no earlier output attached (starting fresh)"
+  },
+  {
+   "utc": "2026-10-17T04:50:12Z",
+   "text": "Versions: python 3.10.20, torch 2.11.0, transformers 5.16.1, accelerate 1.14.0, huggingface_hub 1.29.0"
+  },
+  {
+   "utc": "2026-10-17T04:50:12Z",
+   "text": "GPUs: ['NVIDIA A100-PCIE-40GB', 'NVIDIA A100-PCIE-40GB']"
+  },
+  {
+   "utc": "2026-10-17T04:50:20Z",
+   "text": "Hugging Face access: all 10 model(s) reachable."
+  },
+  {
+   "utc": "2026-10-17T04:50:20Z",
+   "text": "Free disk for model weights: 213 GB"
+  },
+  {
+   "utc": "2026-10-17T04:50:20Z",
+   "text": "[qwen3_14b] 0 of 8420 rows present; starting (Qwen/Qwen3-14B)."
+  },
+  {
+   "utc": "2026-10-17T04:52:42Z",
+   "text": "[qwen3_14b] smoke test passed: template check True, digit mass min 0.9999999998352109, median 0.9999999999997087; commit 40c069824f4251a91eefaf281ebe4c544efd3e18"
+  },
+  {
+   "utc": "2026-10-17T04:52:42Z",
+   "text": "[qwen3_14b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T05:09:10Z",
+   "text": "[qwen3_14b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T05:09:34Z",
+   "text": "[qwen3_14b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T05:10:08Z",
+   "text": "[qwen3_14b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T05:10:09Z",
+   "text": "[qwen3_14b] deleted downloaded weights (/home/hf/hub/models--Qwen--Qwen3-14B)."
+  },
+  {
+   "utc": "2026-10-17T05:10:09Z",
+   "text": "[phi4] 0 of 8420 rows present; starting (microsoft/phi-4)."
+  },
+  {
+   "utc": "2026-10-17T05:12:58Z",
+   "text": "[phi4] smoke test passed: template check True, digit mass min 0.9999998036533044, median 0.9999999241405348; commit 2db69c1c3e91a05d2c64a3185acfbaf36f744e25"
+  },
+  {
+   "utc": "2026-10-17T05:12:58Z",
+   "text": "[phi4] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T05:29:01Z",
+   "text": "[phi4] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T05:29:25Z",
+   "text": "[phi4] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T05:29:58Z",
+   "text": "[phi4] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T05:29:58Z",
+   "text": "[phi4] deleted downloaded weights (/home/hf/hub/models--microsoft--phi-4)."
+  },
+  {
+   "utc": "2026-10-17T05:29:58Z",
+   "text": "[mistral_nemo_12b] 0 of 8420 rows present; starting (mistralai/Mistral-Nemo-Instruct-2407)."
+  },
+  {
+   "utc": "2026-10-17T05:32:12Z",
+   "text": "[mistral_nemo_12b] smoke test passed: template check True, digit mass min 0.9999768331073954, median 0.9999830982416528; commit 04d8a90549d23fc6bd7f642064003592df51e9b3"
+  },
+  {
+   "utc": "2026-10-17T05:32:12Z",
+   "text": "[mistral_nemo_12b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T05:45:41Z",
+   "text": "[mistral_nemo_12b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T05:46:03Z",
+   "text": "[mistral_nemo_12b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T05:46:32Z",
+   "text": "[mistral_nemo_12b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T05:46:32Z",
+   "text": "[mistral_nemo_12b] deleted downloaded weights (/home/hf/hub/models--mistralai--Mistral-Nemo-Instruct-2407)."
+  },
+  {
+   "utc": "2026-10-17T05:46:32Z",
+   "text": "[olmo3_7b] 0 of 8420 rows present; starting (allenai/Olmo-3-7B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T05:48:13Z",
+   "text": "[olmo3_7b] smoke test passed: template check True, digit mass min 0.9997143342516357, median 0.9999914318527773; commit 6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+  },
+  {
+   "utc": "2026-10-17T05:48:13Z",
+   "text": "[olmo3_7b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T05:58:25Z",
+   "text": "[olmo3_7b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T05:58:43Z",
+   "text": "[olmo3_7b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T05:59:06Z",
+   "text": "[olmo3_7b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T05:59:06Z",
+   "text": "[olmo3_7b] deleted downloaded weights (/home/hf/hub/models--allenai--Olmo-3-7B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T05:59:06Z",
+   "text": "[falcon3_10b] 0 of 8420 rows present; starting (tiiuae/Falcon3-10B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T06:01:15Z",
+   "text": "[falcon3_10b] smoke test passed: template check True, digit mass min 0.9985987760573285, median 0.9995484971764782; commit 8799bc6aec0152757221dc6b272d824642db6202"
+  },
+  {
+   "utc": "2026-10-17T06:01:15Z",
+   "text": "[falcon3_10b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T06:14:11Z",
+   "text": "[falcon3_10b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T06:14:31Z",
+   "text": "[falcon3_10b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T06:14:59Z",
+   "text": "[falcon3_10b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T06:14:59Z",
+   "text": "[falcon3_10b] deleted downloaded weights (/home/hf/hub/models--tiiuae--Falcon3-10B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T06:14:59Z",
+   "text": "[granite33_8b] 0 of 8420 rows present; starting (ibm-granite/granite-3.3-8b-instruct)."
+  },
+  {
+   "utc": "2026-10-17T06:16:54Z",
+   "text": "[granite33_8b] smoke test passed: template check True, digit mass min 0.9999768929981259, median 0.9999831452601827; commit 51dd4bc2ade4059a6bd87649d68aa11e4fb2529b"
+  },
+  {
+   "utc": "2026-10-17T06:16:54Z",
+   "text": "[granite33_8b] NOTE: the chat template inserts today's date, so inputs differ from day to day; record the run dates (or pass a fixed date) before the registration."
+  },
+  {
+   "utc": "2026-10-17T06:16:54Z",
+   "text": "[granite33_8b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T06:29:55Z",
+   "text": "[granite33_8b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T06:30:14Z",
+   "text": "[granite33_8b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T06:30:42Z",
+   "text": "[granite33_8b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T06:30:42Z",
+   "text": "[granite33_8b] deleted downloaded weights (/home/hf/hub/models--ibm-granite--granite-3.3-8b-instruct)."
+  },
+  {
+   "utc": "2026-10-17T06:30:42Z",
+   "text": "[gemma3_12b] 0 of 8420 rows present; starting (google/gemma-3-12b-it)."
+  },
+  {
+   "utc": "2026-10-17T06:32:44Z",
+   "text": "[gemma3_12b] smoke test passed: template check True, digit mass min 0.9999999972842488, median 0.9999999990354951; commit 96b6f1eccf38110c56df3a15bffe176da04bfd80"
+  },
+  {
+   "utc": "2026-10-17T06:32:44Z",
+   "text": "[gemma3_12b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T06:48:26Z",
+   "text": "[gemma3_12b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T06:48:51Z",
+   "text": "[gemma3_12b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T06:49:24Z",
+   "text": "[gemma3_12b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T06:49:25Z",
+   "text": "[gemma3_12b] deleted downloaded weights (/home/hf/hub/models--google--gemma-3-12b-it)."
+  },
+  {
+   "utc": "2026-10-17T06:49:25Z",
+   "text": "[qwen3_32b] 0 of 8420 rows present; starting (Qwen/Qwen3-32B)."
+  },
+  {
+   "utc": "2026-10-17T06:54:39Z",
+   "text": "[qwen3_32b] smoke test passed: template check True, digit mass min 0.9999982902404249, median 0.9999996698046777; commit 9216db5781bf21249d130ec9da846c4624c16137"
+  },
+  {
+   "utc": "2026-10-17T06:54:39Z",
+   "text": "[qwen3_32b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T06:56:23Z",
+   "text": "[qwen3_32b] out of GPU memory; retrying once with --batch-tokens 16384 (logged: batches after this point differ from an uninterrupted run)."
+  },
+  {
+   "utc": "2026-10-17T07:32:17Z",
+   "text": "[qwen3_32b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T07:33:00Z",
+   "text": "[qwen3_32b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T07:34:10Z",
+   "text": "[qwen3_32b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T07:34:11Z",
+   "text": "[qwen3_32b] deleted downloaded weights (/home/hf/hub/models--Qwen--Qwen3-32B)."
+  },
+  {
+   "utc": "2026-10-17T07:34:11Z",
+   "text": "[olmo31_32b] 0 of 8420 rows present; starting (allenai/Olmo-3.1-32B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T07:38:58Z",
+   "text": "[olmo31_32b] smoke test passed: template check True, digit mass min 0.9999602346106583, median 0.9999895873336846; commit ac0587e4a7744a551c059d8cd17ba220bc940dae"
+  },
+  {
+   "utc": "2026-10-17T07:38:58Z",
+   "text": "[olmo31_32b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T08:16:15Z",
+   "text": "[olmo31_32b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T08:17:00Z",
+   "text": "[olmo31_32b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T08:18:10Z",
+   "text": "[olmo31_32b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T08:18:10Z",
+   "text": "[olmo31_32b] deleted downloaded weights (/home/hf/hub/models--allenai--Olmo-3.1-32B-Instruct)."
+  },
+  {
+   "utc": "2026-10-17T08:18:10Z",
+   "text": "[gemma3_27b] 0 of 8420 rows present; starting (google/gemma-3-27b-it)."
+  },
+  {
+   "utc": "2026-10-17T08:22:22Z",
+   "text": "[gemma3_27b] smoke test passed: template check True, digit mass min 0.9999999341217554, median 0.9999999946974043; commit 005ad3404e59d6023443cb575daa05336842228a"
+  },
+  {
+   "utc": "2026-10-17T08:22:22Z",
+   "text": "[gemma3_27b] arm repilot."
+  },
+  {
+   "utc": "2026-10-17T08:53:07Z",
+   "text": "[gemma3_27b] arm reversed_scale."
+  },
+  {
+   "utc": "2026-10-17T08:53:54Z",
+   "text": "[gemma3_27b] arm content_free."
+  },
+  {
+   "utc": "2026-10-17T08:54:52Z",
+   "text": "[gemma3_27b] complete: 8420 of 8420 rows."
+  },
+  {
+   "utc": "2026-10-17T08:54:53Z",
+   "text": "[gemma3_27b] deleted downloaded weights (/home/hf/hub/models--google--gemma-3-27b-it)."
+  }
+ ],
+ "models": {
+  "qwen3_14b": {
+   "repo_id": "Qwen/Qwen3-14B",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "7.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nScore:",
+     "7.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nScore:"
+    ],
+    "digit_mass_min": 0.9999999998352109,
+    "digit_mass_median": 0.9999999999997087,
+    "n_rows": 6,
+    "commit": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+   "seconds_scoring_last_run": 909.9580039978027
+  },
+  "phi4": {
+   "repo_id": "microsoft/phi-4",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     " from 1 to 7.<|im_end|><|im_start|>assistant<|im_sep|>Score:",
+     " from 1 to 7.<|im_end|><|im_start|>assistant<|im_sep|>Score:"
+    ],
+    "digit_mass_min": 0.9999998036533044,
+    "digit_mass_median": 0.9999999241405348,
+    "n_rows": 6,
+    "commit": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+   "seconds_scoring_last_run": 891.4274003505707
+  },
+  "mistral_nemo_12b": {
+   "repo_id": "mistralai/Mistral-Nemo-Instruct-2407",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "mplaint end]\n\nReply with one digit from 1 to 7.[/INST]Score:",
+     "mplaint end]\n\nReply with one digit from 1 to 7.[/INST]Score:"
+    ],
+    "digit_mass_min": 0.9999768331073954,
+    "digit_mass_median": 0.9999830982416528,
+    "n_rows": 6,
+    "commit": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+   "seconds_scoring_last_run": 737.1749196052551
+  },
+  "olmo3_7b": {
+   "repo_id": "allenai/Olmo-3-7B-Instruct",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:",
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:"
+    ],
+    "digit_mass_min": 0.9997143342516357,
+    "digit_mass_median": 0.9999914318527773,
+    "n_rows": 6,
+    "commit": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+   "seconds_scoring_last_run": 536.696480512619
+  },
+  "falcon3_10b": {
+   "repo_id": "tiiuae/Falcon3-10B-Instruct",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "end]\n\nReply with one digit from 1 to 7.\n<|assistant|>\nScore:",
+     "end]\n\nReply with one digit from 1 to 7.\n<|assistant|>\nScore:"
+    ],
+    "digit_mass_min": 0.9985987760573285,
+    "digit_mass_median": 0.9995484971764782,
+    "n_rows": 6,
+    "commit": "8799bc6aec0152757221dc6b272d824642db6202",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "8799bc6aec0152757221dc6b272d824642db6202",
+   "seconds_scoring_last_run": 669.5381774902344
+  },
+  "granite33_8b": {
+   "repo_id": "ibm-granite/granite-3.3-8b-instruct",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": true,
+    "template_tails": [
+     "nd_of_text|>\n<|start_of_role|>assistant<|end_of_role|>Score:",
+     "nd_of_text|>\n<|start_of_role|>assistant<|end_of_role|>Score:"
+    ],
+    "digit_mass_min": 0.9999768929981259,
+    "digit_mass_median": 0.9999831452601827,
+    "n_rows": 6,
+    "commit": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+   "seconds_scoring_last_run": 707.1317098140717
+  },
+  "gemma3_12b": {
+   "repo_id": "google/gemma-3-12b-it",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     " digit from 1 to 7.<end_of_turn>\n<start_of_turn>model\nScore:",
+     " digit from 1 to 7.<end_of_turn>\n<start_of_turn>model\nScore:"
+    ],
+    "digit_mass_min": 0.9999999972842488,
+    "digit_mass_median": 0.9999999990354951,
+    "n_rows": 6,
+    "commit": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+   "seconds_scoring_last_run": 878.9504923820496
+  },
+  "qwen3_32b": {
+   "repo_id": "Qwen/Qwen3-32B",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "7.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nScore:",
+     "7.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nScore:"
+    ],
+    "digit_mass_min": 0.9999982902404249,
+    "digit_mass_median": 0.9999996698046777,
+    "n_rows": 6,
+    "commit": "9216db5781bf21249d130ec9da846c4624c16137",
+    "exit_code": 0
+   },
+   "batch_tokens_retry": 16384,
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "seconds_scoring_last_run": 2069.987011194229
+  },
+  "olmo31_32b": {
+   "repo_id": "allenai/Olmo-3.1-32B-Instruct",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:",
+     "ne digit from 1 to 7.<|im_end|>\n<|im_start|>assistant\nScore:"
+    ],
+    "digit_mass_min": 0.9999602346106583,
+    "digit_mass_median": 0.9999895873336846,
+    "n_rows": 6,
+    "commit": "ac0587e4a7744a551c059d8cd17ba220bc940dae",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "ac0587e4a7744a551c059d8cd17ba220bc940dae",
+   "seconds_scoring_last_run": 2151.451468706131
+  },
+  "gemma3_27b": {
+   "repo_id": "google/gemma-3-27b-it",
+   "smoke": {
+    "status": "complete",
+    "template_check": true,
+    "template_uses_date": false,
+    "template_tails": [
+     " digit from 1 to 7.<end_of_turn>\n<start_of_turn>model\nScore:",
+     " digit from 1 to 7.<end_of_turn>\n<start_of_turn>model\nScore:"
+    ],
+    "digit_mass_min": 0.9999999341217554,
+    "digit_mass_median": 0.9999999946974043,
+    "n_rows": 6,
+    "commit": "005ad3404e59d6023443cb575daa05336842228a",
+    "exit_code": 0
+   },
+   "status": "complete",
+   "rows": 8420,
+   "expected": 8420,
+   "commit": "005ad3404e59d6023443cb575daa05336842228a",
+   "seconds_scoring_last_run": 1780.3126332759857
+  }
+ },
+ "substitutions": [],
+ "reply_leads_set": [],
+ "kit": {
+  "stage": "repilot",
+  "sequences": {
+   "repilot": [
+    "repilot",
+    "reversed_scale",
+    "content_free"
+   ]
+  },
+  "draft": false,
+  "reserve_scored": false,
+  "reserve_models": "config/models_reserve.json",
+  "sample_rows": 250,
+  "sample_columns": [
+   "complaint_id",
+   "stratum",
+   "n_words",
+   "in_explain_arm",
+   "in_content_free",
+   "in_reversed_scale",
+   "narrative"
+  ],
+  "sample_source": "data/dev_aug2025/attempt2_and_fallback/PRIVATE_sample_repilot_attempt2.csv",
+  "design_source": "config/design_dev_aug2025.json",
+  "prompts_source": "config/prompts_repilot_attempt2.json",
+  "manifest": {
+   "created_utc": "2026-10-17T00:14:51Z",
+   "stage": "repilot",
+   "sha256": "ab794594a20ffb75c4744c177fc91bc469e5e15eaedf4961ed0caffbe9e1d200",
+   "problems": []
+  }
+ },
+ "arms": [
+  "repilot",
+  "reversed_scale",
+  "content_free"
+ ],
+ "sample": {
+  "path": "/home/run/kit/data/PRIVATE_sample_repilot.csv",
+  "sha256": "aca4aa6c2ac2611a921cc350d0535ceadae641726481b0712f9d8470b1e251b8"
+ },
+ "restored_from": [],
+ "restore_actions": [],
+ "versions": {
+  "python": "3.10.20",
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.35",
+  "torch": "2.11.0",
+  "transformers": "5.16.1",
+  "accelerate": "1.14.0",
+  "huggingface_hub": "1.29.0",
+  "numpy": "2.2.6",
+  "tokenizers": "0.23.3"
+ },
+ "gpus": [
+  "NVIDIA A100-PCIE-40GB",
+  "NVIDIA A100-PCIE-40GB"
+ ],
+ "all_complete": true,
+ "finished_utc": "2026-10-17T08:54:53Z",
+ "seconds": 14682.2
+}

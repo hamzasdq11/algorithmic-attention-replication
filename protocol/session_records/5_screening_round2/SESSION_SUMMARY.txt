@@ -1,0 +1,21 @@
+Session 20261017T120338Z, arm repilot (with reversed_scale, content_free): WORK LEFT.
+  glm4_32b: complete (8420 of 8420 rows)
+  exaone4_32b: complete (8420 of 8420 rows)
+  yi15_34b: complete (8420 of 8420 rows)
+  mistral_small_24b: complete (8420 of 8420 rows)
+  gemma4_31b: complete (8420 of 8420 rows)
+  aya_expanse_32b: complete (8420 of 8420 rows)
+  command_r_32b: complete (8420 of 8420 rows)
+  falcon_h1_34b: failed in smoke test
+  granite4_h_small: failed in smoke test
+  ernie45_21b: complete (8420 of 8420 rows)
+  mistral_small_22b: complete (8420 of 8420 rows)
+  olmo2_32b: complete (8420 of 8420 rows)
+  phi3_medium_14b: complete (8420 of 8420 rows)
+  deepseek_v2_lite: complete (8420 of 8420 rows)
+  stablelm2_12b: complete (8420 of 8420 rows)
+  apertus_8b: complete (8420 of 8420 rows)
+  RULE APPLIED: reply_lead ' ' set for mistral_small_22b.
+  RULE APPLIED: reply_lead ' ' set for deepseek_v2_lite.
+  AS DECLARED: gemma4_31b scored in its generation format (template check False; CHOICES item 95).
+Next: fix anything listed above, attach this version's output to the notebook (Add Input > Notebook Output Files) and run it again; it resumes where this session stopped.

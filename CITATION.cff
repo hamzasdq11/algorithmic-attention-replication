@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the paper and the package."
+title: "Replication package for: Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-22
+license: CC-BY-4.0
+authors:
+  - family-names: Siddiqui
+    given-names: Mohammad Hamza
+    affiliation: Indian Institute of Management Ranchi
+    orcid: "https://orcid.org/0009-0008-4856-9649"
+keywords:
+  - large language models
+  - attention-based view
+  - attention contingency
+  - model multiplicity
+  - algorithmic triage
+  - AI governance
+  - CFPB consumer complaints
+preferred-citation:
+  type: article
+  title: "Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings"
+  authors:
+    - family-names: Siddiqui
+      given-names: Mohammad Hamza
+      affiliation: Indian Institute of Management Ranchi
+      orcid: "https://orcid.org/0009-0008-4856-9649"
+  year: 2026
+  notes: "Manuscript"

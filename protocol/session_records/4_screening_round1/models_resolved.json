@@ -1,0 +1,76 @@
+[
+ {
+  "model_key": "qwen3_14b",
+  "repo_id": "Qwen/Qwen3-14B",
+  "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "phi4",
+  "repo_id": "microsoft/phi-4",
+  "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "mistral_nemo_12b",
+  "repo_id": "mistralai/Mistral-Nemo-Instruct-2407",
+  "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "olmo3_7b",
+  "repo_id": "allenai/Olmo-3-7B-Instruct",
+  "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "falcon3_10b",
+  "repo_id": "tiiuae/Falcon3-10B-Instruct",
+  "revision": "8799bc6aec0152757221dc6b272d824642db6202",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "granite33_8b",
+  "repo_id": "ibm-granite/granite-3.3-8b-instruct",
+  "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "gemma3_12b",
+  "repo_id": "google/gemma-3-12b-it",
+  "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "qwen3_32b",
+  "repo_id": "Qwen/Qwen3-32B",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "olmo31_32b",
+  "repo_id": "allenai/Olmo-3.1-32B-Instruct",
+  "revision": "ac0587e4a7744a551c059d8cd17ba220bc940dae",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "gemma3_27b",
+  "repo_id": "google/gemma-3-27b-it",
+  "revision": "005ad3404e59d6023443cb575daa05336842228a",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ }
+]

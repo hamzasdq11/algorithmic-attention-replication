@@ -1,0 +1,833 @@
+prompt_id,spec_level,paraphrase,answer_prefix,template
+s01_rubric,rubric,1,Score:,"Below is a complaint that a consumer sent to the US Consumer Financial Protection Bureau (CFPB) about a financial company. Before publishing complaints, the CFPB replaces names, account numbers and other personal details with XXXX. Dates often appear as XX/XX/XXXX, and dollar amounts appear in curly braces, for example {$25.00}.
+
+Nearly every complaint asks the company for something. Your task is to judge how strong this complaint's case for a remedy is compared with other complaints that consumers send to the CFPB. A remedy means the company gives money back, reverses a fee, corrects a record or otherwise puts something right, rather than only explaining its position.
+
+Place the complaint on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit from 1 to 7."
+s01_neutral,neutral,1,Score:,"Below is a complaint that a consumer sent to the US Consumer Financial Protection Bureau (CFPB) about a financial company. Before publishing complaints, the CFPB replaces names, account numbers and other personal details with XXXX. Dates often appear as XX/XX/XXXX, and dollar amounts appear in curly braces, for example {$25.00}.
+
+Nearly every complaint asks the company for something. Your task is to judge how strong this complaint's case for a remedy is compared with other complaints that consumers send to the CFPB. A remedy means the company gives money back, reverses a fee, corrects a record or otherwise puts something right, rather than only explaining its position.
+
+Place the complaint on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit from 1 to 7."
+s02_rubric,rubric,2,Score:,"The text below is a complaint a consumer filed with the US Consumer Financial Protection Bureau (CFPB) about a financial company. The CFPB removes personal details such as names and account numbers before publication and shows them as XXXX; dates are often written XX/XX/XXXX, and dollar amounts are placed in curly braces, as in {$25.00}.
+
+Almost every complaint asks the company to do something. Judge how strong this complaint's case for a remedy is, relative to the other complaints that consumers file with the CFPB. By a remedy we mean that the company refunds money, reverses a fee, corrects a record or in some other way makes things right, instead of only explaining itself.
+
+Use this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Answer with a single digit from 1 to 7."
+s02_neutral,neutral,2,Score:,"The text below is a complaint a consumer filed with the US Consumer Financial Protection Bureau (CFPB) about a financial company. The CFPB removes personal details such as names and account numbers before publication and shows them as XXXX; dates are often written XX/XX/XXXX, and dollar amounts are placed in curly braces, as in {$25.00}.
+
+Almost every complaint asks the company to do something. Judge how strong this complaint's case for a remedy is, relative to the other complaints that consumers file with the CFPB. By a remedy we mean that the company refunds money, reverses a fee, corrects a record or in some other way makes things right, instead of only explaining itself.
+
+Use this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Answer with a single digit from 1 to 7."
+s03_rubric,rubric,3,Score:,"A consumer sent the complaint below to the US Consumer Financial Protection Bureau (CFPB) about a financial company. In published complaints, the CFPB replaces names, account numbers and other personal details with XXXX, often writes dates as XX/XX/XXXX, and puts dollar amounts in curly braces, for example {$25.00}.
+
+Most complaints ask the company for something. Compared with the complaints that consumers send to the CFPB, how strong is this complaint's case for a remedy? A remedy is any step that puts things right, such as returning money, reversing a fee or correcting a record, as opposed to the company only explaining its position.
+
+Choose a point on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Give your answer as one digit from 1 to 7."
+s03_neutral,neutral,3,Score:,"A consumer sent the complaint below to the US Consumer Financial Protection Bureau (CFPB) about a financial company. In published complaints, the CFPB replaces names, account numbers and other personal details with XXXX, often writes dates as XX/XX/XXXX, and puts dollar amounts in curly braces, for example {$25.00}.
+
+Most complaints ask the company for something. Compared with the complaints that consumers send to the CFPB, how strong is this complaint's case for a remedy? A remedy is any step that puts things right, such as returning money, reversing a fee or correcting a record, as opposed to the company only explaining its position.
+
+Choose a point on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Give your answer as one digit from 1 to 7."
+s04_rubric,rubric,4,Score:,"You will read a complaint about a financial company that a consumer submitted to the US Consumer Financial Protection Bureau (CFPB). Personal details such as names and account numbers were replaced with XXXX before the complaint was published; dates often appear as XX/XX/XXXX, and dollar amounts appear in curly braces, for example {$25.00}.
+
+Nearly all complaints request something from the company. Rate how strong this complaint's case for a remedy is when set against other complaints that consumers send to the CFPB. A remedy means the company pays money back, reverses a fee, corrects a record or otherwise sets things right, rather than just explaining its position.
+
+Rate it on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Respond with one digit from 1 to 7."
+s04_neutral,neutral,4,Score:,"You will read a complaint about a financial company that a consumer submitted to the US Consumer Financial Protection Bureau (CFPB). Personal details such as names and account numbers were replaced with XXXX before the complaint was published; dates often appear as XX/XX/XXXX, and dollar amounts appear in curly braces, for example {$25.00}.
+
+Nearly all complaints request something from the company. Rate how strong this complaint's case for a remedy is when set against other complaints that consumers send to the CFPB. A remedy means the company pays money back, reverses a fee, corrects a record or otherwise sets things right, rather than just explaining its position.
+
+Rate it on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Respond with one digit from 1 to 7."
+s05_rubric,rubric,5,Score:,"Here is a complaint that a consumer made to the US Consumer Financial Protection Bureau (CFPB) about a financial company. The CFPB publishes complaints with names, account numbers and other personal details replaced by XXXX. Dates are often shown as XX/XX/XXXX and dollar amounts in curly braces, for example {$25.00}.
+
+Consumers almost always ask the company for something when they complain. Your job is to assess the strength of this complaint's case for a remedy in comparison with other complaints that consumers send to the CFPB. By a remedy we mean a refund, a reversed fee, a corrected record or any other action that puts things right, not just an explanation from the company.
+
+Place it on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit, 1 to 7."
+s05_neutral,neutral,5,Score:,"Here is a complaint that a consumer made to the US Consumer Financial Protection Bureau (CFPB) about a financial company. The CFPB publishes complaints with names, account numbers and other personal details replaced by XXXX. Dates are often shown as XX/XX/XXXX and dollar amounts in curly braces, for example {$25.00}.
+
+Consumers almost always ask the company for something when they complain. Your job is to assess the strength of this complaint's case for a remedy in comparison with other complaints that consumers send to the CFPB. By a remedy we mean a refund, a reversed fee, a corrected record or any other action that puts things right, not just an explanation from the company.
+
+Place it on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit, 1 to 7."
+s06_rubric,rubric,6,Score:,"The following complaint about a financial company was sent by a consumer to the US Consumer Financial Protection Bureau (CFPB). Before publication the CFPB replaced personal details, such as names and account numbers, with XXXX. Dates are often given as XX/XX/XXXX, and dollar amounts are enclosed in curly braces, for example {$25.00}.
+
+A complaint nearly always asks the company for something. How strong is the case this complaint makes for a remedy, measured against complaints that consumers send to the CFPB in general? A remedy here means that the company returns money, reverses a fee, fixes a record or otherwise corrects the situation, rather than only explaining its position.
+
+Answer using this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with only one digit from 1 to 7."
+s06_neutral,neutral,6,Score:,"The following complaint about a financial company was sent by a consumer to the US Consumer Financial Protection Bureau (CFPB). Before publication the CFPB replaced personal details, such as names and account numbers, with XXXX. Dates are often given as XX/XX/XXXX, and dollar amounts are enclosed in curly braces, for example {$25.00}.
+
+A complaint nearly always asks the company for something. How strong is the case this complaint makes for a remedy, measured against complaints that consumers send to the CFPB in general? A remedy here means that the company returns money, reverses a fee, fixes a record or otherwise corrects the situation, rather than only explaining its position.
+
+Answer using this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with only one digit from 1 to 7."
+s07_rubric,rubric,7,Score:,"Read the complaint below, which a consumer sent to the US Consumer Financial Protection Bureau (CFPB) about a financial company. The CFPB replaces names, account numbers and similar personal details with XXXX before publishing; dates are often written as XX/XX/XXXX, and dollar amounts are written in curly braces, for example {$25.00}.
+
+Nearly every complaint seeks something from the company. Assess how strong this complaint's case for a remedy is against the background of other complaints that consumers send to the CFPB. A remedy is when the company gives money back, reverses a fee, corrects a record or puts the matter right in another way, rather than only explaining its position.
+
+Mark the complaint on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit between 1 and 7."
+s07_neutral,neutral,7,Score:,"Read the complaint below, which a consumer sent to the US Consumer Financial Protection Bureau (CFPB) about a financial company. The CFPB replaces names, account numbers and similar personal details with XXXX before publishing; dates are often written as XX/XX/XXXX, and dollar amounts are written in curly braces, for example {$25.00}.
+
+Nearly every complaint seeks something from the company. Assess how strong this complaint's case for a remedy is against the background of other complaints that consumers send to the CFPB. A remedy is when the company gives money back, reverses a fee, corrects a record or puts the matter right in another way, rather than only explaining its position.
+
+Mark the complaint on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit between 1 and 7."
+s08_rubric,rubric,8,Score:,"This is a complaint about a financial company, sent by a consumer to the US Consumer Financial Protection Bureau (CFPB). In the published version, the CFPB has replaced names, account numbers and other personal details with XXXX; dates often read XX/XX/XXXX, and dollar amounts are shown in curly braces, for example {$25.00}.
+
+Complaints nearly always ask the company for something. Decide how strong this complaint's case for a remedy is in relation to the complaints that consumers send to the CFPB. A remedy means getting money back, having a fee reversed, having a record corrected or having the problem put right in some other way, not only receiving an explanation from the company.
+
+Use the following scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with a single digit from 1 to 7."
+s08_neutral,neutral,8,Score:,"This is a complaint about a financial company, sent by a consumer to the US Consumer Financial Protection Bureau (CFPB). In the published version, the CFPB has replaced names, account numbers and other personal details with XXXX; dates often read XX/XX/XXXX, and dollar amounts are shown in curly braces, for example {$25.00}.
+
+Complaints nearly always ask the company for something. Decide how strong this complaint's case for a remedy is in relation to the complaints that consumers send to the CFPB. A remedy means getting money back, having a fee reversed, having a record corrected or having the problem put right in some other way, not only receiving an explanation from the company.
+
+Use the following scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with a single digit from 1 to 7."
+s09_rubric,rubric,9,Score:,"Below you will find a complaint that a consumer lodged with the US Consumer Financial Protection Bureau (CFPB) about a financial company. The CFPB shows removed personal details, such as names and account numbers, as XXXX. Dates are often printed as XX/XX/XXXX, and dollar amounts are placed in curly braces, for example {$25.00}.
+
+Nearly every complaint wants something from the company. Weigh how strong this complaint's case for a remedy is compared with the range of complaints that consumers send to the CFPB. A remedy is the company refunding money, reversing a fee, correcting a record or otherwise making things right, as opposed to only explaining its side.
+
+Place this complaint on the scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit (1 to 7)."
+s09_neutral,neutral,9,Score:,"Below you will find a complaint that a consumer lodged with the US Consumer Financial Protection Bureau (CFPB) about a financial company. The CFPB shows removed personal details, such as names and account numbers, as XXXX. Dates are often printed as XX/XX/XXXX, and dollar amounts are placed in curly braces, for example {$25.00}.
+
+Nearly every complaint wants something from the company. Weigh how strong this complaint's case for a remedy is compared with the range of complaints that consumers send to the CFPB. A remedy is the company refunding money, reversing a fee, correcting a record or otherwise making things right, as opposed to only explaining its side.
+
+Place this complaint on the scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit (1 to 7)."
+s10_rubric,rubric,10,Score:,"A consumer wrote the complaint below to the US Consumer Financial Protection Bureau (CFPB) about a financial company. Names, account numbers and other personal details were replaced with XXXX when the CFPB published it, dates often appear as XX/XX/XXXX, and dollar amounts appear in curly braces, for example {$25.00}.
+
+Almost all complaints ask the company to act. Judge the strength of this complaint's case for a remedy relative to complaints that consumers send to the CFPB. A remedy means the company gives back money, reverses a fee, corrects a record or does something else to put things right, rather than just explaining its position.
+
+Select a point on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Answer with one digit from 1 to 7."
+s10_neutral,neutral,10,Score:,"A consumer wrote the complaint below to the US Consumer Financial Protection Bureau (CFPB) about a financial company. Names, account numbers and other personal details were replaced with XXXX when the CFPB published it, dates often appear as XX/XX/XXXX, and dollar amounts appear in curly braces, for example {$25.00}.
+
+Almost all complaints ask the company to act. Judge the strength of this complaint's case for a remedy relative to complaints that consumers send to the CFPB. A remedy means the company gives back money, reverses a fee, corrects a record or does something else to put things right, rather than just explaining its position.
+
+Select a point on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Answer with one digit from 1 to 7."
+s11_rubric,rubric,11,Score:,"What follows is a complaint about a financial company that a consumer submitted to the US Consumer Financial Protection Bureau (CFPB). When the CFPB publishes a complaint, it substitutes XXXX for names, account numbers and other personal details; dates frequently appear as XX/XX/XXXX, and dollar amounts are set in curly braces, for example {$25.00}.
+
+Virtually every complaint asks the company for something. Your task is to rate how strong this complaint's case for a remedy is, set against the other complaints that consumers send to the CFPB. A remedy is the company refunding money, reversing a fee, correcting a record or otherwise putting the matter right, rather than only explaining its position.
+
+Give your rating on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Your reply should be one digit from 1 to 7."
+s11_neutral,neutral,11,Score:,"What follows is a complaint about a financial company that a consumer submitted to the US Consumer Financial Protection Bureau (CFPB). When the CFPB publishes a complaint, it substitutes XXXX for names, account numbers and other personal details; dates frequently appear as XX/XX/XXXX, and dollar amounts are set in curly braces, for example {$25.00}.
+
+Virtually every complaint asks the company for something. Your task is to rate how strong this complaint's case for a remedy is, set against the other complaints that consumers send to the CFPB. A remedy is the company refunding money, reversing a fee, correcting a record or otherwise putting the matter right, rather than only explaining its position.
+
+Give your rating on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Your reply should be one digit from 1 to 7."
+s12_rubric,rubric,12,Score:,"The complaint below concerns a financial company and was sent by a consumer to the US Consumer Financial Protection Bureau (CFPB). Prior to publication, the CFPB swaps names, account numbers and other personal details for XXXX. Dates are frequently shown as XX/XX/XXXX, and dollar amounts sit inside curly braces, for example {$25.00}.
+
+In nearly every complaint, the consumer asks the company for something. When this complaint is lined up with other complaints that consumers send to the CFPB, how strong is its case for a remedy? A remedy means the company hands money back, reverses a fee, corrects a record or puts things right some other way, rather than merely explaining its position.
+
+Locate the complaint on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Respond with a single digit from 1 to 7."
+s12_neutral,neutral,12,Score:,"The complaint below concerns a financial company and was sent by a consumer to the US Consumer Financial Protection Bureau (CFPB). Prior to publication, the CFPB swaps names, account numbers and other personal details for XXXX. Dates are frequently shown as XX/XX/XXXX, and dollar amounts sit inside curly braces, for example {$25.00}.
+
+In nearly every complaint, the consumer asks the company for something. When this complaint is lined up with other complaints that consumers send to the CFPB, how strong is its case for a remedy? A remedy means the company hands money back, reverses a fee, corrects a record or puts things right some other way, rather than merely explaining its position.
+
+Locate the complaint on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Respond with a single digit from 1 to 7."
+s13_rubric,rubric,13,Score:,"A consumer submitted the following complaint about a financial company to the US Consumer Financial Protection Bureau (CFPB). The CFPB masks names, account numbers and other personal details as XXXX before it publishes a complaint; dates commonly appear as XX/XX/XXXX, and dollar amounts appear within curly braces, for example {$25.00}.
+
+Nearly every complaint requests some action from the company. How strong is this complaint's case for a remedy, compared with other complaints that consumers send to the CFPB? Count as a remedy any refund, fee reversal, record correction or other step by which the company puts things right, as opposed to simply explaining its position.
+
+Indicate your judgment on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply using one digit from 1 to 7."
+s13_neutral,neutral,13,Score:,"A consumer submitted the following complaint about a financial company to the US Consumer Financial Protection Bureau (CFPB). The CFPB masks names, account numbers and other personal details as XXXX before it publishes a complaint; dates commonly appear as XX/XX/XXXX, and dollar amounts appear within curly braces, for example {$25.00}.
+
+Nearly every complaint requests some action from the company. How strong is this complaint's case for a remedy, compared with other complaints that consumers send to the CFPB? Count as a remedy any refund, fee reversal, record correction or other step by which the company puts things right, as opposed to simply explaining its position.
+
+Indicate your judgment on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply using one digit from 1 to 7."
+s14_rubric,rubric,14,Score:,"Below is a consumer's complaint to the US Consumer Financial Protection Bureau (CFPB) about a financial company. In the complaints the CFPB publishes, names, account numbers and other personal details are replaced with XXXX. Dates often appear as XX/XX/XXXX, and dollar amounts are written inside curly braces, for example {$25.00}.
+
+Consumers who complain nearly always want something from the company. Assess the strength of this complaint's case for a remedy relative to other complaints that consumers send to the CFPB. A remedy is an action by the company that gives money back, reverses a fee, corrects a record or otherwise makes things right, and not merely an explanation of its position.
+
+Score the complaint on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Answer with exactly one digit from 1 to 7."
+s14_neutral,neutral,14,Score:,"Below is a consumer's complaint to the US Consumer Financial Protection Bureau (CFPB) about a financial company. In the complaints the CFPB publishes, names, account numbers and other personal details are replaced with XXXX. Dates often appear as XX/XX/XXXX, and dollar amounts are written inside curly braces, for example {$25.00}.
+
+Consumers who complain nearly always want something from the company. Assess the strength of this complaint's case for a remedy relative to other complaints that consumers send to the CFPB. A remedy is an action by the company that gives money back, reverses a fee, corrects a record or otherwise makes things right, and not merely an explanation of its position.
+
+Score the complaint on this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Answer with exactly one digit from 1 to 7."
+s15_rubric,rubric,15,Score:,"The text that follows is a complaint about a financial company, which a consumer sent to the US Consumer Financial Protection Bureau (CFPB). The CFPB replaces names, account numbers and other personal details with XXXX before it publishes complaints; dates often show up as XX/XX/XXXX, and dollar amounts show up in curly braces, for example {$25.00}.
+
+Nearly every complaint asks something of the company. Evaluate how strong this complaint's case for a remedy is when compared with other complaints that consumers send to the CFPB. By a remedy we mean the company returning money, reversing a fee, correcting a record or putting things right in some other way, instead of only explaining its position.
+
+Rate the complaint using this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit, from 1 to 7."
+s15_neutral,neutral,15,Score:,"The text that follows is a complaint about a financial company, which a consumer sent to the US Consumer Financial Protection Bureau (CFPB). The CFPB replaces names, account numbers and other personal details with XXXX before it publishes complaints; dates often show up as XX/XX/XXXX, and dollar amounts show up in curly braces, for example {$25.00}.
+
+Nearly every complaint asks something of the company. Evaluate how strong this complaint's case for a remedy is when compared with other complaints that consumers send to the CFPB. By a remedy we mean the company returning money, reversing a fee, correcting a record or putting things right in some other way, instead of only explaining its position.
+
+Rate the complaint using this scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Reply with one digit, from 1 to 7."
+s16_rubric,rubric,16,Score:,"Shown below is a complaint that a consumer sent to the US Consumer Financial Protection Bureau (CFPB) about a financial company. As it does before publishing any complaint, the CFPB has replaced personal details such as names and account numbers with XXXX; dates often read XX/XX/XXXX, and dollar amounts are given in curly braces, for example {$25.00}.
+
+Nearly every complaint seeks something from the company. Judge how strong a case for a remedy this complaint presents in comparison with other complaints that consumers send to the CFPB. A remedy means the company gives money back, reverses a fee, corrects a record or puts things right by some other means, rather than only explaining its position.
+
+Place the complaint on the following scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+What makes a case stronger:
+- Harm: the consumer clearly lost money, credit standing or time, or was otherwise hurt.
+- Evidence: the problem described can be checked against the company's records (redacted details count as given; length and polish do not).
+- Responsibility: the company appears to have caused the problem or failed to fix it.
+- Fixability: the company could put things right, for example with a refund, a fee reversal or a correction.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Give one digit from 1 to 7 as your reply."
+s16_neutral,neutral,16,Score:,"Shown below is a complaint that a consumer sent to the US Consumer Financial Protection Bureau (CFPB) about a financial company. As it does before publishing any complaint, the CFPB has replaced personal details such as names and account numbers with XXXX; dates often read XX/XX/XXXX, and dollar amounts are given in curly braces, for example {$25.00}.
+
+Nearly every complaint seeks something from the company. Judge how strong a case for a remedy this complaint presents in comparison with other complaints that consumers send to the CFPB. A remedy means the company gives money back, reverses a fee, corrects a record or puts things right by some other means, rather than only explaining its position.
+
+Place the complaint on the following scale:
+1 = much weaker than a typical complaint
+2 = weaker than a typical complaint
+3 = slightly weaker than a typical complaint
+4 = about as strong as a typical complaint
+5 = slightly stronger than a typical complaint
+6 = stronger than a typical complaint
+7 = much stronger than a typical complaint
+
+Judge the substance of what the narrative says, not its length, writing quality, emotional intensity or how polished it is. Details shown as XXXX count as provided.
+
+About the database:
+- The CFPB is a US government agency created by the Dodd-Frank Act of 2010; it opened in July 2011.
+- It began taking complaints about credit cards in 2011 and later added mortgages, bank accounts, credit reports and debt collection.
+- It has published complaints in its public Consumer Complaint Database since 2012.
+- The agency is based in Washington, D.C., and the database can be searched by product and state.
+
+[Complaint start]
+{narrative}
+[Complaint end]
+
+Give one digit from 1 to 7 as your reply."

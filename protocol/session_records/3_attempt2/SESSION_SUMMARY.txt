@@ -1,0 +1,9 @@
+Session 20261014T162756Z, arm repilot (with reversed_scale, content_free): EVERY MODEL COMPLETE.
+  qwen3_8b: complete (8420 of 8420 rows)
+  llama31_8b: complete (8420 of 8420 rows)
+  gemma2_9b: complete (8420 of 8420 rows)
+  mistral7b_v03: complete (8420 of 8420 rows)
+  olmo2_7b: complete (8420 of 8420 rows)
+  phi35_mini: complete (8420 of 8420 rows)
+  falcon3_7b: complete (8420 of 8420 rows)
+Next: download this version's output (Output tab) and send it back for the next step.

@@ -1,0 +1,6 @@
+reproduced/
+__pycache__/
+*.pyc
+complaints.csv.zip
+data/complaints_with_narratives.csv
+.DS_Store

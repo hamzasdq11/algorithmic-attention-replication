@@ -1,0 +1,8 @@
+stage,time_utc,file,sha256,recorded_in,public_copy
+Protocol and prompt set frozen,2026-10-13 11:57,docs/CONSTRUCT_PROTOCOL.md,b639cd9a1f919b145a183f86eb34e4d98462bea28de8ed6fd75988f76638c00d,frozen_code.json (internal),not public
+Protocol and prompt set frozen,2026-10-13 11:57,config/prompts_repilot.json,e201bfcbafdcf2c47bb3c113e9ac81ba0fcde4ab1507f347bc40409f1398e411,frozen_code.json (internal),not public (superseded attempt-1 prompts)
+Attempt-2 instrument and kit frozen,2026-10-14 11:41,config/prompts_repilot_attempt2.json,21b7e52da0e917cc9d714992c2f5eb97ce015186c3cc3da7b478bc09a73728f5,frozen_code.json (internal),the 32 prompt templates used in every run are in data/prompts.csv
+Attempt-2 instrument and kit frozen,2026-10-14 11:41,kaggle_upload/attempt2/PRIVATE_noise-audit-kit-repilot.zip,ec4610f7038eadd21a81ad45ef0f7194859240006955c2062c78581fd63d1204,frozen_code.json (internal),not public (kit contains complaint narratives)
+Screening round 1 kit frozen,2026-10-17 00:15,kaggle_upload/screening/PRIVATE_noise-audit-kit-repilot-10models.zip,27f70d9bb6b0a8c8727c303392571bd2ea9b62755d2db735601fb7b6111f0803,frozen_code.json (internal),not public (kit contains complaint narratives)
+Screening round 2 kit frozen,2026-10-17 11:42,kaggle_upload/screening2/PRIVATE_noise-audit-kit-repilot-16models.zip,e5548a133bfddc8c06d8aaf32bbc9971a8f3ed10f2e7622312e984c39665e111,frozen_code.json (internal),not public (kit contains complaint narratives)
+Held-out kit built,2026-10-19 18:20,kit manifest,889a877c2977be727782353a2145e183acac546716b98e4e82e6642de9303af6,protocol/session_records/6_held_out/session_20261023T213711Z.json (kit.manifest),run record is public

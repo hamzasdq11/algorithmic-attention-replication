@@ -1,0 +1,124 @@
+[
+ {
+  "model_key": "glm4_32b",
+  "repo_id": "zai-org/GLM-4-32B-0414",
+  "revision": "077b5c2f5c43bd3239fd605a0600229e8facbd4a",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa",
+  "reply_lead": "\n"
+ },
+ {
+  "model_key": "exaone4_32b",
+  "repo_id": "LGAI-EXAONE/EXAONE-4.0-32B",
+  "revision": "a1d54d1c148c30881ed27e035b650da489b51b92",
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "yi15_34b",
+  "repo_id": "01-ai/Yi-1.5-34B-Chat",
+  "revision": "fa4ffba162f20948bf77c2a30eca952bf0812b7f",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "mistral_small_24b",
+  "repo_id": "mistralai/Mistral-Small-24B-Instruct-2501",
+  "revision": "9527884be6e5616bdd54de542f9ae13384489724",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "gemma4_31b",
+  "repo_id": "google/gemma-4-31B-it",
+  "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "attn_implementation": "sdpa",
+  "generation_format": "with thinking off, the template's generation prompt ends with an empty thought block (<|channel>thought\\n<channel|>), which its rendering of a finished reply leaves out; our input is the model's own non-thinking generation format"
+ },
+ {
+  "model_key": "aya_expanse_32b",
+  "repo_id": "CohereLabs/aya-expanse-32b",
+  "revision": "b306ea27e360683b50c005d7fcbad6a242317910",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "command_r_32b",
+  "repo_id": "CohereLabs/c4ai-command-r-08-2024",
+  "revision": "dc835b893cd3fb8f14b24970dbc2a0a6d3c22ee3",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "falcon_h1_34b",
+  "repo_id": "tiiuae/Falcon-H1-34B-Instruct",
+  "revision": "6e6890e26cba1f58b1e6ee70d654ddf054f9fce8",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "granite4_h_small",
+  "repo_id": "ibm-granite/granite-4.0-h-small",
+  "revision": "b8c0982bab7fde4eb48110f5a069527c008fab39",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "ernie45_21b",
+  "repo_id": "baidu/ERNIE-4.5-21B-A3B-PT",
+  "revision": "87db95487941cb39592ee0abca3b9155a6d19c5c",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "mistral_small_22b",
+  "repo_id": "mistralai/Mistral-Small-Instruct-2409",
+  "revision": "4600506f6b13c7ef89e61a54263f4c9bf483de30",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa",
+  "reply_lead": " "
+ },
+ {
+  "model_key": "olmo2_32b",
+  "repo_id": "allenai/OLMo-2-0325-32B-Instruct",
+  "revision": "b96024342a77a69aa0dda815c3454a671f477463",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "phi3_medium_14b",
+  "repo_id": "microsoft/Phi-3-medium-4k-instruct",
+  "revision": "48d87cd5e0523b430d77e93becd3655cd6897230",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "deepseek_v2_lite",
+  "repo_id": "deepseek-ai/DeepSeek-V2-Lite-Chat",
+  "revision": "85864749cd611b4353ce1decdb286193298f64c7",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa",
+  "reply_lead": " "
+ },
+ {
+  "model_key": "stablelm2_12b",
+  "repo_id": "stabilityai/stablelm-2-12b-chat",
+  "revision": "b6b62cd451b84e848514c00fafa66d9ead9297c5",
+  "chat_template_kwargs": {},
+  "attn_implementation": "sdpa"
+ },
+ {
+  "model_key": "apertus_8b",
+  "repo_id": "swiss-ai/Apertus-8B-Instruct-2509",
+  "revision": "b946d40447b2b597999b9c86d44bee0b452c919f",
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "attn_implementation": "sdpa"
+ }
+]
