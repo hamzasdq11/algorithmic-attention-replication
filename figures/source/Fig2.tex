@@ -1,0 +1,28 @@
+\input{preamble}
+\begin{tikzpicture}
+\node[anchor=west,font=\normalsize] at (0,5) {\textbf{(a)} One cutoff, two configurations};
+\node[align=center] at (16,-3) {Configuration 3}; \node[align=center] at (50,-3) {Configuration 4};
+\foreach \c/\ra/\rb/\s in {1/2/1/0,2/1/4/1,3/5/2/1,4/4/3/1,5/3/6/1,6/6/5/0,7/7/8/0,8/8/7/0}{
+ \pgfmathsetmacro{\ya}{-4-6.4*\ra-(\ra>3)*4} \pgfmathsetmacro{\yb}{-4-6.4*\rb-(\rb>3)*4}
+ \ifnum\s=1 \draw[acc,line width=1pt] (21,\ya)--(45,\yb);\else\draw[grx,line width=.5pt] (21,\ya)--(45,\yb);\fi
+ \pgfmathsetmacro{\ia}{\ra<4?1:0}\pgfmathsetmacro{\ib}{\rb<4?1:0}
+ \ifdim\ia pt>0pt \node[draw,fill=accm,minimum width=10mm,minimum height=5mm] at (16,\ya) {\c};\else\node[draw,fill=white,minimum width=10mm,minimum height=5mm] at (16,\ya) {\c};\fi
+ \ifdim\ib pt>0pt \node[draw,fill=accm,minimum width=10mm,minimum height=5mm] at (50,\yb) {\c};\else\node[draw,fill=white,minimum width=10mm,minimum height=5mm] at (50,\yb) {\c};\fi}
+\draw[dashed,line width=.7pt] (2,-28.4)--(64,-28.4); \node[font=\sm,anchor=west,align=left] at (0,-16.8) {top\\$k=3$};
+\node[anchor=north,align=center] at (33,-64) {$\rho=0.62$, yet two of the three places change\\hands: turnover $T=0.67$};
+\begin{scope}[shift={(76,0)}]
+\node[anchor=west,font=\normalsize] at (0,5) {\textbf{(b)} From queues to selection frequency};
+\node[anchor=west] at (0,-6) {Case}; \foreach \m in {1,...,4} \node at (12+7*\m,-6) {\m}; \node at (29.5,-1.5) {Configuration};
+\node at (50,-6) {$A_i$}; \node at (66,-6) {$A_i(1-A_i)$};
+\draw[line width=.5pt] (0,-9)--(84,-9);
+\foreach \c/\q/\A/\E in {1/{1,1,1,1}/1.00/0,2/{1,1,1,0}/0.75/0.19,3/{1,0,0,1}/0.50/0.25,4/{0,1,0,1}/0.50/0.25,5/{0,0,1,0}/0.25/0.19,6/{0,0,0,0}/0/0,7/{0,0,0,0}/0/0,8/{0,0,0,0}/0/0}{
+ \pgfmathsetmacro{\y}{-7.5-6.2*\c} \node at (4,\y) {\c};
+ \foreach \v [count=\m] in \q {\ifnum\v=1 \fill[accm,draw=black,line width=.4pt] (12+7*\m-3,\y-2.4) rectangle ++(6,4.8);\else\draw[line width=.4pt] (12+7*\m-3,\y-2.4) rectangle ++(6,4.8);\fi}
+ \node at (50,\y) {\A}; \node at (66,\y) {\E};}
+\draw[line width=.5pt] (0,-60.5)--(84,-60.5);
+\node[rotate=90,font=\sm,align=center] at (79,-29.2) {contested}; \draw[decorate,decoration={brace,amplitude=1.4mm},line width=.5pt] (74.5,-17.6)--(74.5,-40.8);
+\node[font=\sm,anchor=west,align=left] at (74.2,-13.7) {consensus\\priority}; 
+\draw[decorate,decoration={brace,amplitude=1.4mm},line width=.5pt] (74.5,-42.6)--(74.5,-59.4); \node[rotate=90,font=\sm,align=center] at (80,-51) {consensus\\exclusion};
+\node[anchor=north,align=center] at (42,-64) {Lemma 1: $\overline{T}=\dfrac{M}{M-1}\cdot\dfrac{1}{k}\displaystyle\sum_i A_i(1-A_i)=\dfrac{4}{3}\cdot\dfrac{0.875}{3}=0.39$,\\[.8mm]the average turnover over all pairs of configurations};
+\end{scope}
+\end{tikzpicture}\end{document}

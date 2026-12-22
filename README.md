@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25503892.svg)](https://doi.org/10.5281/zenodo.25503892)
 
-**Version 1.1.0.** See [`CHANGELOG.md`](CHANGELOG.md) for what changed and [`PROVENANCE.md`](PROVENANCE.md) for which analyses were frozen and which were added after the results were known.
+**Version 1.2.0.** See [`CHANGELOG.md`](CHANGELOG.md) for what changed and [`PROVENANCE.md`](PROVENANCE.md) for which analyses were frozen and which were added after the results were known.
 
 Data, code and results for
 
@@ -19,7 +19,7 @@ pip install -r requirements.txt
 python replicate.py --check
 ```
 
-The script verifies the frozen code hashes, runs the analysis on both samples and then the post hoc scripts, writes everything to `reproduced/`, and compares the new results with the published ones in `results/`. The two tiers are reported separately. The last step compares 76 numbers printed in the paper (Section 4.8, Table 4 and the other values added in v1.1.0) with the computed results. A full run takes about ten minutes on a laptop.
+The script verifies the frozen code hashes, runs the analysis on both samples and then the post hoc scripts, writes everything to `reproduced/`, and compares the new results with the published ones in `results/`. The two tiers are reported separately. The last step compares 103 numbers printed in the paper (Section 4.8, Table 4 and the other values added in v1.1.0 and v1.2.0) with the computed results. A full run takes about ten minutes on a laptop.
 
 ## What is in the package
 
@@ -32,9 +32,9 @@ The script verifies the frozen code hashes, runs the analysis on both samples an
 | `data/free_answer/` | Free-text answers of the 12 held-out models on a 50-complaint subset (used for the readout check). |
 | `data/raw/` | The per-model score files as written by the scoring runs, zipped: all seven next-token logits and probabilities for digits 1–7, the expected digit, the greedy digit, digit mass, seed and timestamp for every rating. |
 | `code/` | The v1.0.0 analysis code, unchanged, with `FROZEN_HASHES.txt`. |
-| `posthoc/` | Post hoc scripts added in v1.1.0, and the check of printed values. Not part of the frozen analysis. |
-| `results/` | The published outputs: `screening`, `held_out`, `screening12` (the 12 held-out models on the screening sample), `revision` (robustness analyses of Sections 4.6 and 4.7 and Appendix C), and `posthoc` (added in v1.1.0). |
-| `figures/` | The six figures (PDF and PNG). In the paper, `conceptual_model` is Fig. 1 and `fig1_…` to `fig5_…` are Figs. 2 to 6. |
+| `posthoc/` | Post hoc scripts added in v1.1.0 and v1.2.0, and the check of printed values. Not part of the frozen analysis. |
+| `results/` | The published outputs: `screening`, `held_out`, `screening12` (the 12 held-out models on the screening sample), `revision` (robustness analyses of Sections 4.6 and 4.7 and Appendix C), and `posthoc` (added in v1.1.0 and v1.2.0). |
+| `figures/` | `Fig1` to `Fig6` as they appear in the paper (PDF and PNG). `figures/source/` holds what draws them: LaTeX files for the diagrams (Figs. 1, 2 and 6) and `data_figures.py` for the charts (Figs. 3 to 5). `figures/earlier/` keeps the figures released in v1.0.0 and v1.1.0, two of which the paper no longer uses because Tables 3 and 6 give the same results. |
 | `protocol/` | The record behind Table 1 of the paper (see below). |
 | `scripts/fetch_narratives.py` | Joins the public complaint narratives to `data/complaints.csv` by ID. |
 
@@ -79,21 +79,21 @@ The CFPB can withdraw a narrative after publication; the script lists any ID who
 
 ## Software
 
-Tested with Python 3.13, numpy 2.5, pandas 3.0, scipy 1.18 and matplotlib 3.11. Any recent versions should work; `scipy.optimize.milp` needs scipy 1.9 or later. Random seeds are fixed in the code (20261221 to 20261225).
+Tested with Python 3.13, numpy 2.5, pandas 3.0, scipy 1.18 and matplotlib 3.11. Any recent versions should work; `scipy.optimize.milp` needs scipy 1.9 or later. Random seeds are fixed in the code (20261221 to 20261226, and 1 for the random panels in `scarcity_floor.py`).
 
 ## Licences
 
 - Data, results, figures and documentation: [CC BY 4.0](LICENSE-DATA.md).
-- Code (`code/`, `posthoc/*.py`, `figures/*.py`, `replicate.py`, `scripts/`): [MIT](LICENSE).
+- Code (`code/`, `posthoc/*.py`, `figures/source/`, `figures/earlier/*.py`, `replicate.py`, `scripts/`): [MIT](LICENSE).
 - The complaint IDs and product categories come from the CFPB Consumer Complaint Database, a public US government dataset.
 
 ## Citation
 
 Please cite the paper and this package:
 
-> Siddiqui, M. H. (2026). *Replication package for: Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings* (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25503892
+> Siddiqui, M. H. (2026). *Replication package for: Algorithmic attention under model uncertainty: Evidence from 31 large language models and 344,000 complaint ratings* (Version 1.2.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25503892
 
-This DOI always resolves to the latest version. Each version also has its own DOI, shown on its Zenodo page; version 1.0.0 is https://doi.org/10.5281/zenodo.25503893. Citation details are also in [`CITATION.cff`](CITATION.cff).
+This DOI always resolves to the latest version. Each version also has its own DOI, shown on its Zenodo page; version 1.0.0 is https://doi.org/10.5281/zenodo.25503893 and version 1.1.0 is https://doi.org/10.5281/zenodo.25505651. Citation details are also in [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

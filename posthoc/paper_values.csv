@@ -75,3 +75,30 @@ Table 4,"rho 0.99, max_not_excluded_20 (%)",46,supplementary_values.json,table4_
 4.8,"p, spread of queue relief rates, screening",0.33,relief.json,screening/P3/p,1,2
 4.8,"p, spread of queue relief rates, held_out",0.59,relief.json,held_out/P3/p,1,2
 4.8,"Detectable relief difference, 80% power (points)",11,relief.json,pooled/P1/mde80,100,0
+4.8,"Expected scarcity contrast, screening",0.09,scarcity_floor.json,screening/scarcity/exp/est,1,2
+4.8,"Observed scarcity contrast, screening",0.21,scarcity_floor.json,screening/scarcity/obs/est,1,2
+4.8,"Excess contrast, screening",0.13,scarcity_floor.json,screening/scarcity/excess/est,1,2
+4.8,"Excess, screening, 95% CI low",0.01,scarcity_floor.json,screening/scarcity/excess/ci95/0,1,2
+4.8,"Excess, screening, 95% CI high",0.24,scarcity_floor.json,screening/scarcity/excess/ci95/1,1,2
+4.8,"Excess contrast, 12 models on screening",0.18,scarcity_floor.json,screening12/scarcity/excess/est,1,2
+4.8,"Excess, 12 models on screening, 95% CI low",0.0,scarcity_floor.json,screening12/scarcity/excess/ci95/0,1,2
+4.8,"Excess, 12 models on screening, 95% CI high",0.29,scarcity_floor.json,screening12/scarcity/excess/ci95/1,1,2
+4.8,"Excess contrast, held_out",0.13,scarcity_floor.json,held_out/scarcity/excess/est,1,2
+4.8,"Excess, held_out, 90% CI low",-0.01,scarcity_floor.json,held_out/scarcity/excess/ci90/0,1,2
+4.8,"Excess, held_out, 90% CI high",0.24,scarcity_floor.json,held_out/scarcity/excess/ci90/1,1,2
+4.8,"Overlap gap at 5% capacity, screening (points)",-10,scarcity_floor.json,screening/scarcity/resid5/est,100,0
+4.8,"Overlap gap at 5% capacity, held_out (points)",-10,scarcity_floor.json,held_out/scarcity/resid5/est,100,0
+4.8,"Overlap gap at 10% capacity, held_out (points)",-3,scarcity_floor.json,held_out/scarcity/resid10/est,100,0
+4.8,"Minimax worst case at 20%, screening (places)",17,scarcity_floor.json,screening/floor/2/minimax,1,0
+4.8,"Lemma 2 floor at 20%, screening (places)",17,scarcity_floor.json,screening/floor/2/floor,1,0
+4.8,"Largest pairwise difference at 20%, screening (places)",33,scarcity_floor.json,screening/floor/2/max_pair,1,0
+4.8,"Minimax worst case at 20%, screening12 (places)",13,scarcity_floor.json,screening12/floor/2/minimax,1,0
+4.8,"Lemma 2 floor at 20%, screening12 (places)",13,scarcity_floor.json,screening12/floor/2/floor,1,0
+4.8,"Largest pairwise difference at 20%, screening12 (places)",25,scarcity_floor.json,screening12/floor/2/max_pair,1,0
+4.8,"Minimax worst case at 20%, held_out (places)",16,scarcity_floor.json,held_out/floor/2/minimax,1,0
+4.8,"Lemma 2 floor at 20%, held_out (places)",16,scarcity_floor.json,held_out/floor/2/floor,1,0
+4.8,"Largest pairwise difference at 20%, held_out (places)",32,scarcity_floor.json,held_out/floor/2/max_pair,1,0
+4.8,Capacity-panel combinations at the floor,8,scarcity_floor.json,summary/at_floor,1,0
+4.8,Capacity-panel combinations examined,18,scarcity_floor.json,summary/combinations,1,0
+4.8,Largest distance from the floor (places),2,scarcity_floor.json,summary/max_excess_places,1,0
+4.8,Random 15-model panels at the floor (of 40),29,scarcity_floor.json,random_15_model_panels_20pct/at_floor,1,0

@@ -1,0 +1,25 @@
+\input{preamble}
+\begin{tikzpicture}
+\foreach \x/\t in {21/Organizational design choices,80/Attentional structure,139/Consequences} \node[font=\itshape] at (\x,4) {\t};
+\draw[grx,line width=.4pt] (0,0)--(160,0);
+\node[bx,minimum width=42mm,minimum height=20mm] (a) at (21,-15) {{\hd Sanctioned configurations}\\[.6mm]\sm breadth set by approval rules:\\\sm models, prompts, readouts};
+\node[bx,minimum width=42mm,minimum height=20mm] (b) at (21,-40) {{\hd Review capacity}\\[.6mm]\sm share of cases that can\\\sm reach reviewers, $k/N$};
+\node[bx,minimum width=42mm,minimum height=20mm] (d) at (21,-65) {{\hd Delegation design}\\[.6mm]\sm single model, aggregation, or\\\sm contested cases to people};
+\draw[acc,line width=1.1pt,fill=accl] (55,-5) rectangle (105,-75);
+\node[font=\hd,text=acc,anchor=north] at (80,-8) {Attention contingency};
+\node[align=center,anchor=north,font=\normalsize\itshape] at (80,-14) {dependence of a case's access\\to review on configuration\\choices that the organization\\treats as interchangeable};
+\draw[acc,line width=.4pt] (58,-33.5)--(102,-33.5);
+\node[anchor=north west,align=left] at (58.5,-36) {\textbf{Case level}\\selection frequency $A_i(k)$\\exposure $A_i(1-A_i)$};
+\fill[grl] (58.5,-51) rectangle (68,-54); \fill[accm] (68.6,-51) rectangle (93,-54); \fill[acc] (93.6,-51) rectangle (101.5,-54);
+\node[font=\sm] at (63.2,-56.6) {$A_i=0$}; \node[font=\sm] at (80.8,-56.6) {contested}; \node[font=\sm] at (97.2,-56.6) {$A_i=1$};
+\node[anchor=north west,align=left] at (58.5,-60.5) {\textbf{Organization level}\\share of contested cases\\expected queue turnover};
+\node[bx,minimum width=42mm,minimum height=23mm] (e) at (139,-23) {{\hd Arbitrary allocation}\\[.6mm]\sm access to review settled by\\\sm an incidental configuration\\\sm choice, not by criteria};
+\node[bx,minimum width=42mm,minimum height=23mm] (f) at (139,-57) {{\hd Attention robustness}\\[.6mm]\sm invariance of the queue across\\\sm sanctioned choices: $\kappa_c$,\\\sm irreducible worst-case turnover};
+\draw[ar] (a.east)--(55,-15) node[midway,above=1mm,font=\sm\itshape]{TP1 (+)};
+\draw[ar] (b.east)--(55,-40) node[midway,above=1mm,font=\sm\itshape]{TP2 ($-$)};
+\draw[ar] (d.east)--(55,-65) node[midway,above=1mm,font=\sm\itshape]{TP4 ($-$)} node[midway,below=1mm,font=\sm]{bounded};
+\draw[ar] (105,-23)--(e.west) node[midway,above=1mm,font=\sm\itshape]{(+)};
+\draw[ar] (105,-57)--(f.west) node[midway,above=1mm,font=\sm\itshape]{($-$)};
+\node[dx,minimum width=70mm,minimum height=13mm] (g) at (80,-92.5) {{\hd Agreement statistics used for approval}\\[.4mm]\sm rank correlation, Kendall's $W$, reliability};
+\draw[<->,dashed,line width=.6pt,grx] (80,-75)--(g.north); \node[anchor=west,font=\sm\itshape] at (82,-80.6) {TP3: weak correspondence};
+\end{tikzpicture}\end{document}

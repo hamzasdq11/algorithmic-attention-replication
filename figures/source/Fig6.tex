@@ -1,0 +1,17 @@
+\input{preamble}
+\begin{tikzpicture}
+\tikzset{st/.style={bx,minimum width=34mm,minimum height=22mm}}
+\node[st] (a) at (17,0) {{\bfseries 1. Define}\\\sm sanctioned models,\\\sm prompts and readouts;\\\sm review capacity};
+\node[st] (b) at (59,0) {{\bfseries 2. Compare}\\\sm rank the same cases\\\sm with a panel of\\\sm configurations};
+\node[st] (c) at (101,0) {{\bfseries 3. Measure}\\\sm queue turnover and\\\sm contested share at the\\\sm operating capacity};
+\node[st] (d) at (143,0) {{\bfseries 4. Aggregate}\\\sm order the cases with\\\sm a rank-based rule\\\sm (Borda or majority)};
+\draw[ar] (a)--(b); \draw[ar] (b)--(c); \draw[ar] (c)--(d);
+\node[fx,minimum width=160mm,minimum height=9mm] (e) at (80,-26) {{\bfseries\color{acc}5. Route each case by its selection frequency}};
+\draw[ar] (d.south)--(143,-21.5);
+\node[bx,minimum width=48mm,minimum height=17mm] (p) at (24,-52) {{\bfseries Consensus priority} ($A_i=1$)\\[.5mm]\sm goes directly to review};
+\node[bx,fill=accm!45,minimum width=48mm,minimum height=17mm] (q) at (80,-52) {{\bfseries Contested} ($0<A_i<1$)\\[.5mm]\sm short human screening decides\\\sm whether it is reviewed};
+\node[bx,minimum width=48mm,minimum height=17mm] (r) at (136,-52) {{\bfseries Consensus exclusion} ($A_i=0$)\\[.5mm]\sm not selected for review};
+\foreach \n/\x in {p/24,q/80,r/136} \draw[ar] (\x,-30.5)--(\n.north);
+\draw[ar,dashed,grx] (0,-26)--(-5,-26)--(-5,0)--(a.west);
+\node[font=\sm\itshape,align=left,anchor=west] at (3,-16) {repeat when a model, a prompt or the capacity changes};
+\end{tikzpicture}\end{document}

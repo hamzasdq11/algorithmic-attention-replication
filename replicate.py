@@ -5,7 +5,7 @@
 
 Two tiers are run and reported separately:
   1. the analysis released in v1.0.0 (frozen code, post-freeze addendum, revision checks) and
-  2. the post hoc analyses in posthoc/, added in v1.1.0 after the main results were known.
+  2. the post hoc analyses in posthoc/, added in v1.1.0 and v1.2.0 after the main results were known.
 
 Outputs are written to reproduced/ (out_screening, out_held_out, out_screening12,
 out_revision, figures, out_posthoc). The scripts in code/ are unchanged since v1.0.0; the
@@ -61,7 +61,7 @@ TIER1 = [("out_screening/results.json", "results/screening/results.json"),
          ("out_held_out/addendum.json", "results/held_out/addendum.json"),
          ("out_revision/revision.json", "results/revision/revision.json")]
 TIER2 = [(f"out_posthoc/{f}.json", f"results/posthoc/{f}.json")
-         for f in ("supplementary_values", "robustness_checks", "relief")]
+         for f in ("supplementary_values", "robustness_checks", "relief", "scarcity_floor")]
 
 
 def check_hashes():
@@ -128,13 +128,13 @@ if __name__ == "__main__":
         run("addendum.py", sample, f"out_{sample}")
     run("revision.py")
     run("figures.py")
-    print("\n=== Post hoc analyses (added in v1.1.0, not part of the frozen analysis) ===")
-    for script in ["supplementary_values.py", "robustness_checks.py", "relief.py"]:
+    print("\n=== Post hoc analyses (added in v1.1.0 and v1.2.0, not part of the frozen analysis) ===")
+    for script in ["supplementary_values.py", "robustness_checks.py", "relief.py", "scarcity_floor.py"]:
         run_posthoc(script)
     if "--check" in sys.argv:
         print("\nTier 1, analysis released in v1.0.0, compared with results/:")
         ok = compare(TIER1)
-        print("\nTier 2, post hoc analyses added in v1.1.0, compared with results/posthoc/:")
+        print("\nTier 2, post hoc analyses added in v1.1.0 and v1.2.0, compared with results/posthoc/:")
         ok &= compare(TIER2)
         ok &= subprocess.run([sys.executable, os.path.join(ROOT, "posthoc", "check_paper_values.py"), os.path.join(OUT, "out_posthoc")]).returncode == 0
         print("\nAll published results reproduced." if ok else "\nSome values differ (see above).")
